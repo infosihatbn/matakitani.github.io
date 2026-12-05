@@ -2,9 +2,21 @@
  "news": {
   "items": [
    {
+    "t": "India’s Ayurveda retreats are gaining interest among wellness tourism fans",
+    "src": "The Star",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQVJRNVo4anJtUUlrZU5LalNjMUxiVmUtZUpiZTdfaGx6Z1ZRQjh6VmpiLVA1SUtPc0ZYeW5RN2huWms5M3V4QmpEVDhFcHRYb2lNRWVhS3czbHZ4cjRaNWRoT0JMVUJSWm1vZXJJd2tGUlRySi12WlZSSzJMcUdsTElBeE9OWHNoS2pUcUt1VU5SUWoxZ2drNGY2RERiUTcwanlPcGNtWDduR2NoUGZtODlrVTFibGlmaWhmbm5Yb09BTGtQVUdN?oc=5",
+    "d": "2026-12-05"
+   },
+   {
     "t": "Blast at Singapore's Jurong Island silo: One dead, five still in hospital",
     "src": "The Star",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa01TQlhNRDlQYW1LUjU4NlE3MWg2N3l3cDhrbC1jYnJSWS1BaHhDR3lhWm4yclFEQ1NlR3FZcEY3V3R5LTNUUDlBcGk0OXdPQlZhcVd0Y3czTk9zd2l0M0k5VjhoMmUxTHhJcmllM2F6N3kzWEVaRHAtTXhhX0p6dTViSnlSRHFGX21hbGFVYk4tUDBkVEJENmVNM280a3pyRVZXSWM4OHRmd3lCeVA4Ty1BQURhbFh4bFpqczk3RGNNdlpqUjlGNkFwOEx5Qjh0cVE?oc=5",
+    "d": "2026-12-04"
+   },
+   {
+    "t": "Good air quality continues across all districts",
+    "src": "Borneo Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSFU4VE1EdUpwYnRhdEgxZWx2bDJONVpSTnVmakR0eXdvT1NpbW81T3NzdEFLa2Zld2l3UkViUHNVVUxjdnlLd1d3QkxfUEUwUEhZdWRwUHRKb1hrczdPdjlHY2hXZENxV0FyQXB6Rkk4bV9sQnBWLXN5S2ZhSHREX3VhT19QNEE?oc=5",
     "d": "2026-12-04"
    },
    {
@@ -24,24 +36,18 @@
     "src": "Borneo Bulletin",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNUJkQmtHTWRWZFYyZmhURkF1TXlnVkZYdWd1Tks0UTFoMjBmZ1BTQ3I1ajY4OTdnZk5vM2RDQXNzbDg0RFljRWZ6OUdPSVFuT3JSSGEzaEgyaF96UUF1eC1KTHJTdDV5aWc5eUlQNFA0WF8zbGpIbUlmTHNGRVRxdFQzcw?oc=5",
     "d": "2026-12-03"
-   },
-   {
-    "t": "Brunei MOH finds detox and slimming product adulterated with Bisacodyl",
-    "src": "The Star",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXJSX19PYy05eG1JSXJ3ejhEM2FrZW1WVHFXQVhhaFdxME9jTkJnZWRYdkdweXBOeWd3Z0l4VU1HOElISlhqX3VKbmg5M1BITWRfc2hlWW5hS29OUmJzbWNnUWVfRG1lOGhlLVBkVXdwOEJqX1piaUFuWWFOSC1rNk1NZTBlT1ZqZVhsUVVDTzkwR3FiMHlLVHMyT2I1eEhZXzd0QndteGZObHFOTUdWR3NjNGV1ZDd5cWxPbmxqSlRXSmQzc0ZrVVpFZ3dxUQ?oc=5",
-    "d": "2026-12-02"
-   },
-   {
-    "t": "16 measles cases confirmed in Brunei, extra vaccine for infants",
-    "src": "The Star",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWUdWRFhvVGhNWldacDUyS0x6QW9PX2h5T0VDWWhHMzY2WjQ5S283aTJ3VVBnZEc0SU0wNHd5Y1N2Q3VlaExwd1daSm9WVjJrZWR3WmoxT0dwWGtKY2Vha3FWanpTX1V4Uno3RlZRRHBmQ1VmSzFhSW9YX1plX1ZKUDd2LWlFb2lLc0JNWTBlNi1yUkM4SzU2TW9RamFpVkRGM0hWWl82VmpQakFvTml1TzBoNE1mTnVfQ3g4TUxVXzhySU0?oc=5",
-    "d": "2026-12-02"
    }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "sea": {
   "items": [
+   {
+    "t": "Hemostasis via Intraoperative Silicone Oil Pressurization During Endoresection of Uveal Melanoma: An \"Under-Oil\" Surgical Modification",
+    "src": "Retina",
+    "d": "2026 Dec 3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138508/"
+   },
    {
     "t": "TFOS Ambassador Summit: Unmet needs and future scientific and clinical solutions for ocular surface diseases in Latin America",
     "src": "American Journal of Ophthalmology",
@@ -71,15 +77,9 @@
     "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 3",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43132249/"
-   },
-   {
-    "t": "Optic Disc Margin Obscuration After Congenital Cataract Surgery",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43131052/"
    }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
  "bimj": {
   "items": [
@@ -96,9 +96,9 @@
     "url": "https://moh.gov.bn/wp-content/uploads/2025/05/BIMJ2025-21-12-21.pdf"
    }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  },
- "checked": "2026-12-04T10:54+00:00",
+ "checked": "2026-12-05T03:16+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -334,6 +334,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43098452/"
    }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
  }
 }
