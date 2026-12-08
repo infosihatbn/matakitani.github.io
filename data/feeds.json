@@ -2,22 +2,16 @@
  "news": {
   "items": [
    {
-    "t": "Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
-    "src": "Malay Mail",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3RhOGNsMG9ld0VXTXdaZWlWSXVQX1o5ZWc2eWRfbS1zdWhQTnJzRmdoN05CX0pkaEUzTnVoNVdaS0hZV25CbnFqR1hEYzBnSVNlUXFxNkZPQWYyWHZ1Z2VzVUVmMDB4U0J5d3JGSTZqenAyTkV1a3ZxT0VMeEtDd2RBWmdjVUlGeUYxejhjUFhia1Fud1FqZ3REcWJzZVJFSlh5Vm9PNFJIWl84R1lyZ3VoaFV0MUxtQnltWThR?oc=5",
-    "d": "2026-12-06"
-   },
-   {
     "t": "How ill health turned Abang Abdul Rahman into Abang Johari",
     "src": "Free Malaysia Today",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVhGR2syZ1RNOXhlQVc4WXhYREFjY0s1WVlvb1RTaHdEcHo4QktMcjQwZFl2M2lXNEppSk5UOWdIUzBUU2VnaTJMLUxsa3ZPRnMtdHhvamRHS29pQ2ZROGhOWWZndlBVZTh6cnFLRTVrYmpDUFFKT2pOQzhROE80c01oWThMM3BaNkM3aEZ3M0x5dEQ1djN0LWpaUE5jZC05N2otLUhBY2g2UWFjaTl5ck5GZ3NvaFNKclRr?oc=5",
     "d": "2026-12-06"
    },
    {
-    "t": "Blast at Singapore's Jurong Island silo: One dead, five still in hospital",
-    "src": "The Star",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa01TQlhNRDlQYW1LUjU4NlE3MWg2N3l3cDhrbC1jYnJSWS1BaHhDR3lhWm4yclFEQ1NlR3FZcEY3V3R5LTNUUDlBcGk0OXdPQlZhcVd0Y3czTk9zd2l0M0k5VjhoMmUxTHhJcmllM2F6N3kzWEVaRHAtTXhhX0p6dTViSnlSRHFGX21hbGFVYk4tUDBkVEJENmVNM280a3pyRVZXSWM4OHRmd3lCeVA4Ty1BQURhbFh4bFpqczk3RGNNdlpqUjlGNkFwOEx5Qjh0cVE?oc=5",
-    "d": "2026-12-04"
+    "t": "Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
+    "src": "Malay Mail",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3RhOGNsMG9ld0VXTXdaZWlWSXVQX1o5ZWc2eWRfbS1zdWhQTnJzRmdoN05CX0pkaEUzTnVoNVdaS0hZV25CbnFqR1hEYzBnSVNlUXFxNkZPQWYyWHZ1Z2VzVUVmMDB4U0J5d3JGSTZqenAyTkV1a3ZxT0VMeEtDd2RBWmdjVUlGeUYxejhjUFhia1Fud1FqZ3REcWJzZVJFSlh5Vm9PNFJIWl84R1lyZ3VoaFV0MUxtQnltWThR?oc=5",
+    "d": "2026-12-06"
    },
    {
     "t": "Good air quality continues across all districts",
@@ -36,50 +30,56 @@
     "src": "Borneo Bulletin",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNUJkQmtHTWRWZFYyZmhURkF1TXlnVkZYdWd1Tks0UTFoMjBmZ1BTQ3I1ajY4OTdnZk5vM2RDQXNzbDg0RFljRWZ6OUdPSVFuT3JSSGEzaEgyaF96UUF1eC1KTHJTdDV5aWc5eUlQNFA0WF8zbGpIbUlmTHNGRVRxdFQzcw?oc=5",
     "d": "2026-12-03"
+   },
+   {
+    "t": "Brunei MOH finds detox and slimming product adulterated with Bisacodyl",
+    "src": "The Star",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXJSX19PYy05eG1JSXJ3ejhEM2FrZW1WVHFXQVhhaFdxME9jTkJnZWRYdkdweXBOeWd3Z0l4VU1HOElISlhqX3VKbmg5M1BITWRfc2hlWW5hS29OUmJzbWNnUWVfRG1lOGhlLVBkVXdwOEJqX1piaUFuWWFOSC1rNk1NZTBlT1ZqZVhsUVVDTzkwR3FiMHlLVHMyT2I1eEhZXzd0QndteGZObHFOTUdWR3NjNGV1ZDd5cWxPbmxqSlRXSmQzc0ZrVVpFZ3dxUQ?oc=5",
+    "d": "2026-12-02"
    }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
  },
  "sea": {
   "items": [
    {
-    "t": "Foveal Threat Index: A Direction-Sensitive Biomarker of Ciliary Neurotrophic Factor Treatment Effects in Macular Telangiectasia Type 2",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43141044/"
+    "t": "Prognostic Factors for Visual Outcome in Childhood Glaucoma: A Systematic Review and Meta-Analysis",
+    "src": "Ophthalmology",
+    "d": "2026 Dec 7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148863/"
    },
    {
-    "t": "Multimodal retinal imaging identifies a persistent microvascular phenotype in repaired aortic coarctation: an oculomics study",
-    "src": "Eye",
-    "d": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139845/"
-   },
-   {
-    "t": "Impact of Glycemic Control on Risk of Progression to Proliferative Diabetic Retinopathy after Cataract Surgery: A Survival Analysis",
-    "src": "Ophthalmology Retina",
-    "d": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139323/"
-   },
-   {
-    "t": "Anterior Segment OCT-Derived Posterior Irregularity and Cultured CEC Transplantation Outcomes in Fuchs Endothelial Corneal Dystrophy",
+    "t": "Age-Specific Axial Length Growth After Monofocal Intraocular Lens Implantation in Pediatric Cataracts",
     "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139151/"
+    "d": "2026 Dec 7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148698/"
    },
    {
-    "t": "Hemostasis via Intraoperative Silicone Oil Pressurization During Endoresection of Uveal Melanoma: An \"Under-Oil\" Surgical Modification",
-    "src": "Retina",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138508/"
+    "t": "Laser Photocoagulation, Intravitreal Pharmacotherapy, or Observation for Retinal Arterial Macroaneurysm: A Systematic Review and Meta-Analysis",
+    "src": "Survey of Ophthalmology",
+    "d": "2026 Dec 7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148644/"
    },
    {
-    "t": "TFOS Ambassador Summit: Unmet needs and future scientific and clinical solutions for ocular surface diseases in Latin America",
+    "t": "Antithrombotic Therapy and Ocular Hemorrhage: A Retina-Focused Review of Mechanisms, Disease-Specific Risks, and Clinical Implications",
+    "src": "Survey of Ophthalmology",
+    "d": "2026 Dec 7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148643/"
+   },
+   {
+    "t": "Pigment Epithelial Detachment Thickness Increase as an Early Structural OCT Biomarker of Recurrence in Type 1 Macular Neovascularization",
     "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43132254/"
+    "d": "2026 Dec 6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144764/"
+   },
+   {
+    "t": "Retinal Detachment in Retinitis Pigmentosa: A Systematic Review",
+    "src": "Survey of Ophthalmology",
+    "d": "2026 Dec 6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144738/"
    }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
  },
  "bimj": {
   "items": [
@@ -98,11 +98,11 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-07T02:58+00:00",
+ "checked": "2026-12-08T07:23+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
-  "bimj": "ok (2)",
+  "bimj": "failed: HTTPError: HTTP Error 404: Not Found",
   "sub": "ok (cornea 6, glaucoma 6, medret 6, vr 6, neuro 6, paeds 6)"
  },
  "sub": {
@@ -114,7 +114,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139151/"
    },
    {
-    "t": "Evolutionary Disconnect in In Vivo Animal Models of Bacterial Keratitis: Half-Century-Old Model Strains Fail to Represent Contemporary Antimicrobial Resistance Landscapes",
+    "t": "Evolutionary disconnect in in vivo animal models of bacterial keratitis: Half-century-old model strains fail to represent contemporary antimicrobial resistance landscapes",
     "src": "The Ocular Surface",
     "d": "2026 Dec 3",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43132388/"
@@ -146,6 +146,12 @@
   ],
   "glaucoma": [
    {
+    "t": "Prognostic Factors for Visual Outcome in Childhood Glaucoma: A Systematic Review and Meta-Analysis",
+    "src": "Ophthalmology",
+    "d": "2026 Dec 7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148863/"
+   },
+   {
     "t": "Glaucoma and the risk of incident dementia: a systematic review and meta-analysis",
     "src": "Graefe's Archive",
     "d": "2026 Dec 5",
@@ -174,12 +180,6 @@
     "src": "Eye",
     "d": "2026 Nov 30",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43113745/"
-   },
-   {
-    "t": "Five-year outcomes of Ahmed glaucoma valve compared with Aurolab aqueous drainage implant in primary congenital glaucoma with failed combined trabeculotomy-trabeculectomy",
-    "src": "J AAPOS",
-    "d": "2026 Nov 30",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43112946/"
    }
   ],
   "medret": [
@@ -222,6 +222,12 @@
   ],
   "vr": [
    {
+    "t": "Retinal Detachment in Retinitis Pigmentosa: A Systematic Review",
+    "src": "Survey of Ophthalmology",
+    "d": "2026 Dec 6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144738/"
+   },
+   {
     "t": "Retinal reflectivity and choroidal vascularity index as structural biomarkers in idiopathic epiretinal membrane",
     "src": "Graefe's Archive",
     "d": "2026 Dec 3",
@@ -250,12 +256,6 @@
     "src": "Retina",
     "d": "2026 Nov 30",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43112426/"
-   },
-   {
-    "t": "Anatomical and Visual Outcomes After Retinectomy for Complex Retinal Detachment: A Systematic Review and Meta-analysis",
-    "src": "Retina",
-    "d": "2026 Nov 30",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43112423/"
    }
   ],
   "neuro": [
@@ -298,6 +298,18 @@
   ],
   "paeds": [
    {
+    "t": "Influence of social determinants of health on visual outcomes in retinoblastoma",
+    "src": "J AAPOS",
+    "d": "2026 Dec 7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148668/"
+   },
+   {
+    "t": "Association of neighborhood opportunity with enucleation in children with retinoblastoma",
+    "src": "J AAPOS",
+    "d": "2026 Dec 7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148666/"
+   },
+   {
     "t": "Long-term outcomes of retinopathy of prematurity patients with persistent avascular retina post treatment with anti-VEGF monotherapy",
     "src": "J AAPOS",
     "d": "2026 Dec 5",
@@ -320,20 +332,8 @@
     "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 3",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43132253/"
-   },
-   {
-    "t": "Bifidobacterium longum Subspecies infantis and Retinopathy of Prematurity Severity",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43130999/"
-   },
-   {
-    "t": "Machine learning models to predict treatment response and final visual outcomes in amblyopia",
-    "src": "J AAPOS",
-    "d": "2026 Dec 1",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43119276/"
    }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
  }
 }
