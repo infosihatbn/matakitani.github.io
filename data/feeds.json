@@ -2,15 +2,15 @@
  "news": {
   "items": [
    {
-    "t": "How ill health turned Abang Abdul Rahman into Abang Johari",
-    "src": "Free Malaysia Today",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVhGR2syZ1RNOXhlQVc4WXhYREFjY0s1WVlvb1RTaHdEcHo4QktMcjQwZFl2M2lXNEppSk5UOWdIUzBUU2VnaTJMLUxsa3ZPRnMtdHhvamRHS29pQ2ZROGhOWWZndlBVZTh6cnFLRTVrYmpDUFFKT2pOQzhROE80c01oWThMM3BaNkM3aEZ3M0x5dEQ1djN0LWpaUE5jZC05N2otLUhBY2g2UWFjaTl5ck5GZ3NvaFNKclRr?oc=5",
-    "d": "2026-12-06"
-   },
-   {
     "t": "Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
     "src": "Malay Mail",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3RhOGNsMG9ld0VXTXdaZWlWSXVQX1o5ZWc2eWRfbS1zdWhQTnJzRmdoN05CX0pkaEUzTnVoNVdaS0hZV25CbnFqR1hEYzBnSVNlUXFxNkZPQWYyWHZ1Z2VzVUVmMDB4U0J5d3JGSTZqenAyTkV1a3ZxT0VMeEtDd2RBWmdjVUlGeUYxejhjUFhia1Fud1FqZ3REcWJzZVJFSlh5Vm9PNFJIWl84R1lyZ3VoaFV0MUxtQnltWThR?oc=5",
+    "d": "2026-12-06"
+   },
+   {
+    "t": "How ill health turned Abang Abdul Rahman into Abang Johari",
+    "src": "Free Malaysia Today",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVhGR2syZ1RNOXhlQVc4WXhYREFjY0s1WVlvb1RTaHdEcHo4QktMcjQwZFl2M2lXNEppSk5UOWdIUzBUU2VnaTJMLUxsa3ZPRnMtdHhvamRHS29pQ2ZROGhOWWZndlBVZTh6cnFLRTVrYmpDUFFKT2pOQzhROE80c01oWThMM3BaNkM3aEZ3M0x5dEQ1djN0LWpaUE5jZC05N2otLUhBY2g2UWFjaTl5ck5GZ3NvaFNKclRr?oc=5",
     "d": "2026-12-06"
    },
    {
@@ -38,48 +38,48 @@
     "d": "2026-12-02"
    }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
  },
  "sea": {
   "items": [
+   {
+    "t": "Optical coherence tomography angiography after vitreoretinal surgery: Retinal and choroidal biomarkers across epiretinal membrane, macular hole and retinal detachment",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152702/"
+   },
+   {
+    "t": "Scleral Birefringence in Central Serous Chorioretinopathy by Polarization-Sensitive OCT",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152010/"
+   },
+   {
+    "t": "Cavitation Phenotypes and Pointwise Retinal Sensitivity in Macular Telangiectasia Type 2: A Post Hoc Analysis from the NTMT-03-A Trial",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152009/"
+   },
+   {
+    "t": "Diagnostic Codes for Low Vision and Blindness Incompletely Capture Measured Visual Acuity Impairment in a National Electronic Health Record Cohort",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151709/"
+   },
+   {
+    "t": "Ridge Thickness as a Predictor of Disease Progression in Retinopathy of Prematurity Using Ultra-widefield OCT",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151697/"
+   },
    {
     "t": "Prognostic Factors for Visual Outcome in Childhood Glaucoma: A Systematic Review and Meta-Analysis",
     "src": "Ophthalmology",
     "d": "2026 Dec 7",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43148863/"
-   },
-   {
-    "t": "Age-Specific Axial Length Growth After Monofocal Intraocular Lens Implantation in Pediatric Cataracts",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 7",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43148698/"
-   },
-   {
-    "t": "Laser Photocoagulation, Intravitreal Pharmacotherapy, or Observation for Retinal Arterial Macroaneurysm: A Systematic Review and Meta-Analysis",
-    "src": "Survey of Ophthalmology",
-    "d": "2026 Dec 7",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43148644/"
-   },
-   {
-    "t": "Antithrombotic Therapy and Ocular Hemorrhage: A Retina-Focused Review of Mechanisms, Disease-Specific Risks, and Clinical Implications",
-    "src": "Survey of Ophthalmology",
-    "d": "2026 Dec 7",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43148643/"
-   },
-   {
-    "t": "Pigment Epithelial Detachment Thickness Increase as an Early Structural OCT Biomarker of Recurrence in Type 1 Macular Neovascularization",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 6",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43144764/"
-   },
-   {
-    "t": "Retinal Detachment in Retinitis Pigmentosa: A Systematic Review",
-    "src": "Survey of Ophthalmology",
-    "d": "2026 Dec 6",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43144738/"
    }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-08T07:23+00:00",
+ "checked": "2026-12-09T06:21+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,12 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "Longitudinal changes in corneal layer thickness following netarsudil initiation in primary open-angle glaucoma: An anterior segment OCT study",
+    "src": "Graefe's Archive",
+    "d": "2026 Dec 8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149772/"
+   },
    {
     "t": "Anterior Segment OCT-Derived Posterior Irregularity and Cultured CEC Transplantation Outcomes in Fuchs Endothelial Corneal Dystrophy",
     "src": "American Journal of Ophthalmology",
@@ -136,15 +142,15 @@
     "src": "Survey of Ophthalmology",
     "d": "2026 Dec 2",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43126222/"
-   },
-   {
-    "t": "Sibling screening for early detection of keratoconus: prevalence and severity in a high-risk population in South India",
-    "src": "J AAPOS",
-    "d": "2026 Dec 1",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43119275/"
    }
   ],
   "glaucoma": [
+   {
+    "t": "Longitudinal changes in corneal layer thickness following netarsudil initiation in primary open-angle glaucoma: An anterior segment OCT study",
+    "src": "Graefe's Archive",
+    "d": "2026 Dec 8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149772/"
+   },
    {
     "t": "Prognostic Factors for Visual Outcome in Childhood Glaucoma: A Systematic Review and Meta-Analysis",
     "src": "Ophthalmology",
@@ -174,15 +180,15 @@
     "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 1",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43119265/"
-   },
-   {
-    "t": "Intraocular pressure spikes after intravitreal injections: a fifteen-year retrospective study",
-    "src": "Eye",
-    "d": "2026 Nov 30",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43113745/"
    }
   ],
   "medret": [
+   {
+    "t": "Scleral Birefringence in Central Serous Chorioretinopathy by Polarization-Sensitive OCT",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152010/"
+   },
    {
     "t": "Long-term outcomes of retinopathy of prematurity patients with persistent avascular retina post treatment with anti-VEGF monotherapy",
     "src": "J AAPOS",
@@ -212,15 +218,15 @@
     "src": "American Journal of Ophthalmology",
     "d": "2026 Nov 29",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43110401/"
-   },
-   {
-    "t": "Diabetic retinopathy feature utilisation in 54 convolutional neural networks: A heatmap analysis",
-    "src": "Acta Ophthalmologica",
-    "d": "2026 Nov 26",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43100070/"
    }
   ],
   "vr": [
+   {
+    "t": "Optical coherence tomography angiography after vitreoretinal surgery: Retinal and choroidal biomarkers across epiretinal membrane, macular hole and retinal detachment",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152702/"
+   },
    {
     "t": "Retinal Detachment in Retinitis Pigmentosa: A Systematic Review",
     "src": "Survey of Ophthalmology",
@@ -250,12 +256,6 @@
     "src": "Retina",
     "d": "2026 Nov 30",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43112428/"
-   },
-   {
-    "t": "OCT Angiography-Based Evaluation of Epiretinal Membrane Foveoschisis and Lamellar Macular Hole",
-    "src": "Retina",
-    "d": "2026 Nov 30",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43112426/"
    }
   ],
   "neuro": [
@@ -298,6 +298,12 @@
   ],
   "paeds": [
    {
+    "t": "Ridge Thickness as a Predictor of Disease Progression in Retinopathy of Prematurity Using Ultra-widefield OCT",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151697/"
+   },
+   {
     "t": "Influence of social determinants of health on visual outcomes in retinoblastoma",
     "src": "J AAPOS",
     "d": "2026 Dec 7",
@@ -326,14 +332,8 @@
     "src": "J AAPOS",
     "d": "2026 Dec 4",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139123/"
-   },
-   {
-    "t": "Surgical procedure type and postoperative experience after childhood horizontal strabismus: implications for reoperation rates in IXT-1",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43132253/"
    }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
  }
 }
