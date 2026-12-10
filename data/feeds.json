@@ -2,10 +2,10 @@
  "news": {
   "items": [
    {
-    "t": "Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
-    "src": "Malay Mail",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3RhOGNsMG9ld0VXTXdaZWlWSXVQX1o5ZWc2eWRfbS1zdWhQTnJzRmdoN05CX0pkaEUzTnVoNVdaS0hZV25CbnFqR1hEYzBnSVNlUXFxNkZPQWYyWHZ1Z2VzVUVmMDB4U0J5d3JGSTZqenAyTkV1a3ZxT0VMeEtDd2RBWmdjVUlGeUYxejhjUFhia1Fud1FqZ3REcWJzZVJFSlh5Vm9PNFJIWl84R1lyZ3VoaFV0MUxtQnltWThR?oc=5",
-    "d": "2026-12-06"
+    "t": "JPMC Holds Rehabilitation Training to Strengthen Patient Function Assessment",
+    "src": "联合日报",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ib0ZuWWVRREw2VnNQREdTQXlqVUI1S3p0b3FWaDhrckRtQkRWbTFzV1pjX3pmekJvXzhPQnpteEpYWUtmeTFyR2NTSlF0RHUzUjNIVFByRUR4TVJRTktUZE1hNFdtdURkUXkyTGtQYw?oc=5",
+    "d": "2026-12-09"
    },
    {
     "t": "How ill health turned Abang Abdul Rahman into Abang Johari",
@@ -32,54 +32,54 @@
     "d": "2026-12-03"
    },
    {
-    "t": "Brunei MOH finds detox and slimming product adulterated with Bisacodyl",
+    "t": "16 measles cases confirmed in Brunei, extra vaccine for infants",
     "src": "The Star",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXJSX19PYy05eG1JSXJ3ejhEM2FrZW1WVHFXQVhhaFdxME9jTkJnZWRYdkdweXBOeWd3Z0l4VU1HOElISlhqX3VKbmg5M1BITWRfc2hlWW5hS29OUmJzbWNnUWVfRG1lOGhlLVBkVXdwOEJqX1piaUFuWWFOSC1rNk1NZTBlT1ZqZVhsUVVDTzkwR3FiMHlLVHMyT2I1eEhZXzd0QndteGZObHFOTUdWR3NjNGV1ZDd5cWxPbmxqSlRXSmQzc0ZrVVpFZ3dxUQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWUdWRFhvVGhNWldacDUyS0x6QW9PX2h5T0VDWWhHMzY2WjQ5S283aTJ3VVBnZEc0SU0wNHd5Y1N2Q3VlaExwd1daSm9WVjJrZWR3WmoxT0dwWGtKY2Vha3FWanpTX1V4Uno3RlZRRHBmQ1VmSzFhSW9YX1plX1ZKUDd2LWlFb2lLc0JNWTBlNi1yUkM4SzU2TW9RamFpVkRGM0hWWl82VmpQakFvTml1TzBoNE1mTnVfQ3g4TUxVXzhySU0?oc=5",
     "d": "2026-12-02"
    }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
  },
  "sea": {
   "items": [
    {
-    "t": "Optical coherence tomography angiography after vitreoretinal surgery: Retinal and choroidal biomarkers across epiretinal membrane, macular hole and retinal detachment",
-    "src": "Acta Ophthalmologica",
-    "d": "2026 Dec 8",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43152702/"
+    "t": "Suprachoroidal delivery of HER2-specific CAR-T/NK cells eradicated intraocular uveal melanoma and preserved vision",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161056/"
    },
    {
-    "t": "Scleral Birefringence in Central Serous Chorioretinopathy by Polarization-Sensitive OCT",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43152010/"
+    "t": "Fundus image-based deep learning algorithm for early childhood myopia detection in a real-world population study",
+    "src": "Asia-Pacific Journal of Ophthalmology",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160433/"
    },
    {
-    "t": "Cavitation Phenotypes and Pointwise Retinal Sensitivity in Macular Telangiectasia Type 2: A Post Hoc Analysis from the NTMT-03-A Trial",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43152009/"
+    "t": "Computational multispectral-informed deep learning for predicting functional and structural changes in glaucoma from color fundus photographs",
+    "src": "Asia-Pacific Journal of Ophthalmology",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160432/"
    },
    {
-    "t": "Diagnostic Codes for Low Vision and Blindness Incompletely Capture Measured Visual Acuity Impairment in a National Electronic Health Record Cohort",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151709/"
+    "t": "Anterior versus Pars Plana Vitrectomy During Yamane Intrascleral Haptic Fixation in Eyes with Traumatic Lens Dislocation or Aphakia with Vitreous Loss: A Multicenter Study in High-Risk Eyes",
+    "src": "Retina",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159649/"
    },
    {
-    "t": "Ridge Thickness as a Predictor of Disease Progression in Retinopathy of Prematurity Using Ultra-widefield OCT",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151697/"
+    "t": "OCT-Defined Anatomical Healing Phenotypes in Highly Myopic Macular Holes",
+    "src": "Retina",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159647/"
    },
    {
-    "t": "Prognostic Factors for Visual Outcome in Childhood Glaucoma: A Systematic Review and Meta-Analysis",
-    "src": "Ophthalmology",
-    "d": "2026 Dec 7",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43148863/"
+    "t": "Evaluation of Corneal Biomechanical Properties Using Corvis ST in Patients Undergoing Scleral Buckling for Rhegmatogenous Retinal Detachment",
+    "src": "Retina",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159616/"
    }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-09T06:21+00:00",
+ "checked": "2026-12-10T10:06+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,30 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "Evaluation of Corneal Biomechanical Properties Using Corvis ST in Patients Undergoing Scleral Buckling for Rhegmatogenous Retinal Detachment",
+    "src": "Retina",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159616/"
+   },
+   {
+    "t": "Customized Transepithelial PRK Combined With Accelerated CXL Following CAIRS Insertion: 1-Year Outcomes of a Prospective Pilot Case Series",
+    "src": "J Refract Surg",
+    "d": "2026 Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158699/"
+   },
+   {
+    "t": "Long-term outcomes of accelerated transepithelial corneal crosslinking in progressive pediatric keratoconus: a 10-year follow-up",
+    "src": "Graefe's Archive",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155243/"
+   },
+   {
+    "t": "LONG-TERM EXTREME FLATTENING AFTER CORNEAL CROSS-LINKING: STROMAL KERATOCYTE DEPLETION AND BIOMECHANICAL PROFILE",
+    "src": "American Journal of Ophthalmology",
+    "d": "2026 Dec 8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154219/"
+   },
    {
     "t": "Longitudinal changes in corneal layer thickness following netarsudil initiation in primary open-angle glaucoma: An anterior segment OCT study",
     "src": "Graefe's Archive",
@@ -118,33 +142,21 @@
     "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 4",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139151/"
-   },
-   {
-    "t": "Evolutionary disconnect in in vivo animal models of bacterial keratitis: Half-century-old model strains fail to represent contemporary antimicrobial resistance landscapes",
-    "src": "The Ocular Surface",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43132388/"
-   },
-   {
-    "t": "TFOS Ambassador Summit: Unmet needs and future scientific and clinical solutions for ocular surface diseases in Latin America",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43132254/"
-   },
-   {
-    "t": "MicroRNAs at the crossroads of ocular surface homeostasis, regeneration, disease and treatment",
-    "src": "Progress in Retinal and Eye Research",
-    "d": "2026 Dec 2",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43126409/"
-   },
-   {
-    "t": "Beyond Omega-3: A Narrative Review of the Dry Eye Assessment and Management (DREAM) Evidence Base",
-    "src": "Survey of Ophthalmology",
-    "d": "2026 Dec 2",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43126222/"
    }
   ],
   "glaucoma": [
+   {
+    "t": "Computational multispectral-informed deep learning for predicting functional and structural changes in glaucoma from color fundus photographs",
+    "src": "Asia-Pacific Journal of Ophthalmology",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160432/"
+   },
+   {
+    "t": "Optic disc tilt and structural progression in myopic glaucoma assessed using optical coherence tomography: a 10-year longitudinal study",
+    "src": "Graefe's Archive",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155242/"
+   },
    {
     "t": "Longitudinal changes in corneal layer thickness following netarsudil initiation in primary open-angle glaucoma: An anterior segment OCT study",
     "src": "Graefe's Archive",
@@ -168,18 +180,6 @@
     "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 3",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43132250/"
-   },
-   {
-    "t": "Hyphema and Anterior Chamber Flattening After Glaucoma Surgery",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43131000/"
-   },
-   {
-    "t": "Anterior uveitis in pseudoexfoliation glaucoma across two US datasets",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 1",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43119265/"
    }
   ],
   "medret": [
@@ -222,6 +222,24 @@
   ],
   "vr": [
    {
+    "t": "Anterior versus Pars Plana Vitrectomy During Yamane Intrascleral Haptic Fixation in Eyes with Traumatic Lens Dislocation or Aphakia with Vitreous Loss: A Multicenter Study in High-Risk Eyes",
+    "src": "Retina",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159649/"
+   },
+   {
+    "t": "Evaluation of Corneal Biomechanical Properties Using Corvis ST in Patients Undergoing Scleral Buckling for Rhegmatogenous Retinal Detachment",
+    "src": "Retina",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159616/"
+   },
+   {
+    "t": "Streptococcal Endophthalmitis at a Tertiary Referral Center: 25-Year Trends in Clinical Settings, Antimicrobial Susceptibilities, and Visual Outcomes",
+    "src": "Retina",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159612/"
+   },
+   {
     "t": "Optical coherence tomography angiography after vitreoretinal surgery: Retinal and choroidal biomarkers across epiretinal membrane, macular hole and retinal detachment",
     "src": "Acta Ophthalmologica",
     "d": "2026 Dec 8",
@@ -238,24 +256,6 @@
     "src": "Graefe's Archive",
     "d": "2026 Dec 3",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43127065/"
-   },
-   {
-    "t": "Vitreous proteomics applied to rhegmatogenous retinal detachment; a systematic review",
-    "src": "Eye",
-    "d": "2026 Dec 2",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43126973/"
-   },
-   {
-    "t": "Biopsy-Confirmed Vitreoretinal Infiltration in Plasma Cell Leukemia Presenting with Hyperopic Shift and Serous Retinal Detachment",
-    "src": "Retina",
-    "d": "2026 Dec 1",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43117939/"
-   },
-   {
-    "t": "Quantification of Retinal Displacement from Near-Infrared Reflectance Images in Rhegmatogenous Retinal Detachment",
-    "src": "Retina",
-    "d": "2026 Nov 30",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43112428/"
    }
   ],
   "neuro": [
@@ -298,6 +298,18 @@
   ],
   "paeds": [
    {
+    "t": "Fundus image-based deep learning algorithm for early childhood myopia detection in a real-world population study",
+    "src": "Asia-Pacific Journal of Ophthalmology",
+    "d": "2026 Dec 9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160433/"
+   },
+   {
+    "t": "Different patterns of Association of Stereopsis and Interocular Suppression in Amblyopia and Strabismus",
+    "src": "American Journal of Ophthalmology",
+    "d": "2026 Dec 8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154220/"
+   },
+   {
     "t": "Ridge Thickness as a Predictor of Disease Progression in Retinopathy of Prematurity Using Ultra-widefield OCT",
     "src": "Ophthalmology Science",
     "d": "2027 Jan",
@@ -320,20 +332,8 @@
     "src": "J AAPOS",
     "d": "2026 Dec 5",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43143139/"
-   },
-   {
-    "t": "Intravitreal aflibercept in retinopathy of prematurity: results from the randomized BUTTERFLEYE trial",
-    "src": "J AAPOS",
-    "d": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139124/"
-   },
-   {
-    "t": "Incidence of uveitis after pediatric cataract surgery in the IRIS Registry",
-    "src": "J AAPOS",
-    "d": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139123/"
    }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
  }
 }
