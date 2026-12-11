@@ -2,6 +2,18 @@
  "news": {
   "items": [
    {
+    "t": "HCM City fully subsidises health insurance premiums for almost 200,000 citizens aged 60 to 64",
+    "src": "The Star",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdGNfdEg5NmpnZU4wN0pmNjRXUnJmZFZzRkktaDFjWVJQSXlKb2dWcGM4SWY4Y3JXcWh6Q1BvYVdiMnlpX0ZlcV8yaUFaUTdLbU9iOFcyNW5aZzRGM0tRNzIzQ0lVdjdFajRTRURxcGNrckZ4MUlGMEFUbXNTWnZDMFNna2NVZ2tOWlk2WkFMYTJNUlEtV0ZMd0dBZzl3TjM1M1ZEZ3dJSEhudHVjV0VrRTViR3dyVWxkS0lPdTNrWHlMM3JMNHBQZmNyYUlyNmpCOGNDNVRkeUpHbFdTNGZKS3E0S01pNG1GNjVZ?oc=5",
+    "d": "2026-12-11"
+   },
+   {
+    "t": "Parents and NGO call for vape ban to be expedited",
+    "src": "The Star",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXgyYUZlaVZrZ1pud0VCSklPTEI0VmdCWjVYTWRGdGNKakpmRnc4TURFLVI4NndTYTZ3ZTZJTk0yeEFWQWVEbmhDWERmcld2amwweWZZWndNampGeHNHUGhqZDFjNnJDdU5yWlZpSTFwRHNiN1VrcFlXSmxBSVEtMEEyU1pkc1RneU1BNDl6MzN1aHdUa051bXpERmtiTTA?oc=5",
+    "d": "2026-12-10"
+   },
+   {
     "t": "JPMC Holds Rehabilitation Training to Strengthen Patient Function Assessment",
     "src": "联合日报",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ib0ZuWWVRREw2VnNQREdTQXlqVUI1S3p0b3FWaDhrckRtQkRWbTFzV1pjX3pmekJvXzhPQnpteEpYWUtmeTFyR2NTSlF0RHUzUjNIVFByRUR4TVJRTktUZE1hNFdtdURkUXkyTGtQYw?oc=5",
@@ -24,62 +36,50 @@
     "src": "World Health Organization (WHO)",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOS1DbTV0eHNUcE1Ud1lqZ2JldWFWTWxDYUVONFAyUVVzb0xSM0FraUJnR0VwWTVzaldIbmszd3lyWXdDMjdOUUE2UW5iVXBqU2J4eWVfU2ZZUVEyanY2X2RNdF9aeGZ5d3J3VE9TRTB1WE0xZVNadlRIVVhtdk51ejBPRWxNOElNbk9oZk9xa3FJZ3FYUXk1cWpkQTFLRmdFVjFEZXZ1UEc3SUs3d0gyTjVKVXAyYXh4d0hWMHI3bExWTldGS3N0QnpTV2F2N1VQU3RqMzVEX0xkVENCbXhF?oc=5",
     "d": "2026-12-03"
-   },
-   {
-    "t": "Good air quality recorded across the Sultanate",
-    "src": "Borneo Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNUJkQmtHTWRWZFYyZmhURkF1TXlnVkZYdWd1Tks0UTFoMjBmZ1BTQ3I1ajY4OTdnZk5vM2RDQXNzbDg0RFljRWZ6OUdPSVFuT3JSSGEzaEgyaF96UUF1eC1KTHJTdDV5aWc5eUlQNFA0WF8zbGpIbUlmTHNGRVRxdFQzcw?oc=5",
-    "d": "2026-12-03"
-   },
-   {
-    "t": "16 measles cases confirmed in Brunei, extra vaccine for infants",
-    "src": "The Star",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWUdWRFhvVGhNWldacDUyS0x6QW9PX2h5T0VDWWhHMzY2WjQ5S283aTJ3VVBnZEc0SU0wNHd5Y1N2Q3VlaExwd1daSm9WVjJrZWR3WmoxT0dwWGtKY2Vha3FWanpTX1V4Uno3RlZRRHBmQ1VmSzFhSW9YX1plX1ZKUDd2LWlFb2lLc0JNWTBlNi1yUkM4SzU2TW9RamFpVkRGM0hWWl82VmpQakFvTml1TzBoNE1mTnVfQ3g4TUxVXzhySU0?oc=5",
-    "d": "2026-12-02"
    }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
  },
  "sea": {
   "items": [
    {
-    "t": "Suprachoroidal delivery of HER2-specific CAR-T/NK cells eradicated intraocular uveal melanoma and preserved vision",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43161056/"
+    "t": "Stretch cord and stretch strap-related ocular trauma in the United States, 2006-2025: an emergency department study",
+    "src": "Eye",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167373/"
    },
    {
-    "t": "Fundus image-based deep learning algorithm for early childhood myopia detection in a real-world population study",
-    "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43160433/"
+    "t": "Epidemiology of uveitis in Taiwan: a 19-year multicentre study",
+    "src": "Eye",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167372/"
    },
    {
-    "t": "Computational multispectral-informed deep learning for predicting functional and structural changes in glaucoma from color fundus photographs",
-    "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43160432/"
+    "t": "Just desserts in the 1700s: Taylor's strabismus operation and Casanova's intraocular lens",
+    "src": "American Journal of Ophthalmology",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166816/"
    },
    {
-    "t": "Anterior versus Pars Plana Vitrectomy During Yamane Intrascleral Haptic Fixation in Eyes with Traumatic Lens Dislocation or Aphakia with Vitreous Loss: A Multicenter Study in High-Risk Eyes",
-    "src": "Retina",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43159649/"
+    "t": "Neurodevelopmental Outcomes After Anti-VEGF vs Laser for Retinopathy of Prematurity",
+    "src": "Ophthalmology",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166801/"
    },
    {
-    "t": "OCT-Defined Anatomical Healing Phenotypes in Highly Myopic Macular Holes",
-    "src": "Retina",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43159647/"
+    "t": "Helicobacter pylori Infection Is Not Associated with Glaucoma: A Large-Scale Retrospective Cohort Study",
+    "src": "Ophthalmology Glaucoma",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166600/"
    },
    {
-    "t": "Evaluation of Corneal Biomechanical Properties Using Corvis ST in Patients Undergoing Scleral Buckling for Rhegmatogenous Retinal Detachment",
-    "src": "Retina",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43159616/"
+    "t": "Eligibility Criteria and Participant Demographics and Exclusion Risk in Diabetic Macular Edema Trials",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165198/"
    }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-10T10:06+00:00",
+ "checked": "2026-12-11T11:21+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,12 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "Keratocyte progenitor cells govern corneal stromal maturation and regenerative wound healing",
+    "src": "The Ocular Surface",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166825/"
+   },
    {
     "t": "Evaluation of Corneal Biomechanical Properties Using Corvis ST in Patients Undergoing Scleral Buckling for Rhegmatogenous Retinal Detachment",
     "src": "Retina",
@@ -136,15 +142,15 @@
     "src": "Graefe's Archive",
     "d": "2026 Dec 8",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43149772/"
-   },
-   {
-    "t": "Anterior Segment OCT-Derived Posterior Irregularity and Cultured CEC Transplantation Outcomes in Fuchs Endothelial Corneal Dystrophy",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139151/"
    }
   ],
   "glaucoma": [
+   {
+    "t": "Helicobacter pylori Infection Is Not Associated with Glaucoma: A Large-Scale Retrospective Cohort Study",
+    "src": "Ophthalmology Glaucoma",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166600/"
+   },
    {
     "t": "Computational multispectral-informed deep learning for predicting functional and structural changes in glaucoma from color fundus photographs",
     "src": "Asia-Pacific Journal of Ophthalmology",
@@ -174,15 +180,33 @@
     "src": "Graefe's Archive",
     "d": "2026 Dec 5",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139954/"
-   },
-   {
-    "t": "Intraocular Pressure Outcomes and Risk Factors Associated with Failure After Paul Glaucoma Implant",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43132250/"
    }
   ],
   "medret": [
+   {
+    "t": "Venous overcrossing at the causative arteriovenous crossing is associated with vitreous hemorrhage in branch retinal vein occlusion",
+    "src": "Graefe's Archive",
+    "d": "2026 Dec 11",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167424/"
+   },
+   {
+    "t": "Neurodevelopmental Outcomes After Anti-VEGF vs Laser for Retinopathy of Prematurity",
+    "src": "Ophthalmology",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166801/"
+   },
+   {
+    "t": "Eligibility Criteria and Participant Demographics and Exclusion Risk in Diabetic Macular Edema Trials",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165198/"
+   },
+   {
+    "t": "Long-term diabetic retinopathy screening outcomes in the elderly: A retrospective cohort study",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164400/"
+   },
    {
     "t": "Scleral Birefringence in Central Serous Chorioretinopathy by Polarization-Sensitive OCT",
     "src": "Ophthalmology Science",
@@ -194,30 +218,6 @@
     "src": "J AAPOS",
     "d": "2026 Dec 5",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43143139/"
-   },
-   {
-    "t": "Correlation between cone photoreceptor density and outer retinal layer thicknesses in intermediate age-related macular degeneration",
-    "src": "Graefe's Archive",
-    "d": "2026 Dec 5",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139953/"
-   },
-   {
-    "t": "Impact of Glycemic Control on Risk of Progression to Proliferative Diabetic Retinopathy after Cataract Surgery: A Survival Analysis",
-    "src": "Ophthalmology Retina",
-    "d": "2026 Dec 4",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43139323/"
-   },
-   {
-    "t": "Impact of Pioglitazone Use on Anti-VEGF Treatment Response in Diabetic Macular Edema",
-    "src": "Retina",
-    "d": "2026 Nov 30",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43112431/"
-   },
-   {
-    "t": "Real World Efficacy and Safety of Voretigene Neparvovec in patients with RPE65-mediated Retinal Dystrophy: A Systematic Review and Meta-analysis",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Nov 29",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43110401/"
    }
   ],
   "vr": [
@@ -246,7 +246,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43152702/"
    },
    {
-    "t": "Retinal Detachment in Retinitis Pigmentosa: A Systematic Review",
+    "t": "Retinal detachment in retinitis pigmentosa: A systematic review",
     "src": "Survey of Ophthalmology",
     "d": "2026 Dec 6",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43144738/"
@@ -298,6 +298,18 @@
   ],
   "paeds": [
    {
+    "t": "Just desserts in the 1700s: Taylor's strabismus operation and Casanova's intraocular lens",
+    "src": "American Journal of Ophthalmology",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166816/"
+   },
+   {
+    "t": "Neurodevelopmental Outcomes After Anti-VEGF vs Laser for Retinopathy of Prematurity",
+    "src": "Ophthalmology",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166801/"
+   },
+   {
     "t": "Fundus image-based deep learning algorithm for early childhood myopia detection in a real-world population study",
     "src": "Asia-Pacific Journal of Ophthalmology",
     "d": "2026 Dec 9",
@@ -320,20 +332,8 @@
     "src": "J AAPOS",
     "d": "2026 Dec 7",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43148668/"
-   },
-   {
-    "t": "Association of neighborhood opportunity with enucleation in children with retinoblastoma",
-    "src": "J AAPOS",
-    "d": "2026 Dec 7",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43148666/"
-   },
-   {
-    "t": "Long-term outcomes of retinopathy of prematurity patients with persistent avascular retina post treatment with anti-VEGF monotherapy",
-    "src": "J AAPOS",
-    "d": "2026 Dec 5",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43143139/"
    }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
  }
 }
