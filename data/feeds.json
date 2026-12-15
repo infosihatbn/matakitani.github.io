@@ -2,10 +2,28 @@
  "news": {
   "items": [
    {
+    "t": "Police probe alleged medical negligence after boy, 17, dies at Kulim Hospital",
+    "src": "NST Online",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdEJtcTJLOVh0aU42VWY2MEdIeGw5cS1lMHZ6RU5BR3hZLXg2eG92ZFh2RnZ0dkJMa3FxZF9XSEdyT2hmTktvaGZtcjRVZ1gzQVpnUFZsRTd5NG1obi1hcmx6MHIxNkFhOEJTbmp6dFM5Mlpvd3lpYjA2aDA3VlNsZ3VBZUQwOUhFeS1ubzNMaS1vX3FqdmhsVy01U3hSdF9XUlVEQ3B6WEZ5ZVJRMHhsQUZYR0phb1g5OTBCNWFaVWh1bXppS18w0gG6AUFVX3lxTE5ZM3NOLW1SeGt2N2hiem5ZSGlnUGF1eE9zMVFvdVVJWWxqNkJrM0NMNFl3S0ZvTlkyTC1DSW9nNENJdTFaTnFfemtsVldJeVlTS1RnQnF0X0R1Z2NSSUdZRzZKanFzcnk4eU5vaUtJZUpYc1ZUTF9YYzNJSy1majVNbkhaR0lRbXpXWll5M1lmbGdqQ2t1dUVJYVFYX1pERUNacU41X2JWU0Zwc3hOU2R0WGRENEpCNFRlQQ?oc=5",
+    "d": "2026-12-15"
+   },
+   {
+    "t": "Closing the kidney care gap",
+    "src": "NST Online",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWdvRjFLTlRETDVUWmN4M0t3a1JrcFZha29zZDI0anQzTVVPSTZDX3I4OGEtaFpXaFBMSm5XT3M5LUNkT3ZEb2NFQjVDNDJmbl9yd2czTnhiMjFLcElmUHQwNWhwS3dDdjVwbGxXZFAtUjdlYTZDR2dNTXdnSXNsZGd3MNIBiAFBVV95cUxPTTRMM2hpVzhPSGFucDROUlYxLXBhX0ZfNXVwMVlXczRRYmF1WUIxcVZjZldGU0hPcGRueEN2OU0xNW1CcWhCUC1FaVdoVTY2bHdwVk8zRlNkUk5wZm1oSkdzSmpKcWtaeUJuSlVCT1R3M3RFTDh0WlpULWpvbkp0d19tNjFOdmVf?oc=5",
+    "d": "2026-12-13"
+   },
+   {
     "t": "SHENA Holds Occupational Safety and Health Training Seminar to Explain New Institution Registration Requirements",
     "src": "联合日报",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KNlBiV2M3TG9QTUxTOTJ1Y2hyelpFVGR5VUlURHNGeExqMmFhM2h2UklNTTNmLTNIejNCRkotU3JVU01Ta3JuR2R4Vzhib2tOU3h3Y0FQQkJvMnM2cVE1NmJUaGVMTjBhVEk5d1gxdw?oc=5",
     "d": "2026-12-12"
+   },
+   {
+    "t": "Perijove in Malaysia: Should we be worried about the new Covid-19 subvariant?",
+    "src": "NST Online",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNUVDX3l5MjJfekc3UWZEVlZSalQxMDZSN0ZrekptRHN0cXFkZy1KSEJBeng3T3F0TFlpM1JIaWJKU2ZuM1ZjSm5pQ1pMMXNHQXE3SjlxVmkxR0ZnSjZXTlBrMDBlM3ROWU1PUm04TE9McDh5NGJPZVpTWjhNUmNlRWp0S05SUTRueEdCMEZRRXQ0NVVSVm9uTldxZHc2TXlmcEsyanBfYTF5T2sya1lHTEx0V1h1QU45X0M5XzZ6WEZ1ckpLakRpa1EyWmYyQdIBwAFBVV95cUxNN1ctd0JsaVlPYTFLS2FvX0NCTWxUUkFTbDhpS1c5eXdyeXlzS2xLQjdVTmNzeHItY3ZheUJuSE1feFB4QXJOUUdOdFV4ZERqWVc1WkFsUDJQQ1B0dDhOUjlZbjk2bVU0VGF0eEYtcUJuTUxfd25CTUpDLWZuZW5ZU01sSDBuQW11SjZlMjVLWjUxWDhoN3lfT3FMNzhBWElWQkJKNHJON2RIMi1QeEVJOXBPNEM5by1KakpuTjJreGI?oc=5",
+    "d": "2026-12-10"
    },
    {
     "t": "JPMC Holds Rehabilitation Training to Strengthen Patient Function Assessment",
@@ -18,68 +36,50 @@
     "src": "Free Malaysia Today",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVhGR2syZ1RNOXhlQVc4WXhYREFjY0s1WVlvb1RTaHdEcHo4QktMcjQwZFl2M2lXNEppSk5UOWdIUzBUU2VnaTJMLUxsa3ZPRnMtdHhvamRHS29pQ2ZROGhOWWZndlBVZTh6cnFLRTVrYmpDUFFKT2pOQzhROE80c01oWThMM3BaNkM3aEZ3M0x5dEQ1djN0LWpaUE5jZC05N2otLUhBY2g2UWFjaTl5ck5GZ3NvaFNKclRr?oc=5",
     "d": "2026-12-06"
-   },
-   {
-    "t": "Good air quality continues across all districts",
-    "src": "Borneo Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSFU4VE1EdUpwYnRhdEgxZWx2bDJONVpSTnVmakR0eXdvT1NpbW81T3NzdEFLa2Zld2l3UkViUHNVVUxjdnlLd1d3QkxfUEUwUEhZdWRwUHRKb1hrczdPdjlHY2hXZENxV0FyQXB6Rkk4bV9sQnBWLXN5S2ZhSHREX3VhT19QNEE?oc=5",
-    "d": "2026-12-04"
-   },
-   {
-    "t": "Building national capacity for simulation exercises to strengthen health security",
-    "src": "World Health Organization (WHO)",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOS1DbTV0eHNUcE1Ud1lqZ2JldWFWTWxDYUVONFAyUVVzb0xSM0FraUJnR0VwWTVzaldIbmszd3lyWXdDMjdOUUE2UW5iVXBqU2J4eWVfU2ZZUVEyanY2X2RNdF9aeGZ5d3J3VE9TRTB1WE0xZVNadlRIVVhtdk51ejBPRWxNOElNbk9oZk9xa3FJZ3FYUXk1cWpkQTFLRmdFVjFEZXZ1UEc3SUs3d0gyTjVKVXAyYXh4d0hWMHI3bExWTldGS3N0QnpTV2F2N1VQU3RqMzVEX0xkVENCbXhF?oc=5",
-    "d": "2026-12-03"
-   },
-   {
-    "t": "Good air quality recorded across the Sultanate",
-    "src": "Borneo Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNUJkQmtHTWRWZFYyZmhURkF1TXlnVkZYdWd1Tks0UTFoMjBmZ1BTQ3I1ajY4OTdnZk5vM2RDQXNzbDg0RFljRWZ6OUdPSVFuT3JSSGEzaEgyaF96UUF1eC1KTHJTdDV5aWc5eUlQNFA0WF8zbGpIbUlmTHNGRVRxdFQzcw?oc=5",
-    "d": "2026-12-03"
    }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "sea": {
   "items": [
    {
-    "t": "Revisiting the Link Between Age-related Macular Degeneration and Glaucoma",
-    "src": "Survey of Ophthalmology",
-    "d": "2026 Dec 13",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43181362/"
-   },
-   {
-    "t": "Effects of non-ocular patient factors on large language model recommendations for retinal conditions",
+    "t": "Cannula detachment in intraocular surgery: an under-recognised and preventable cause of visual loss. A narrative review",
     "src": "Eye",
-    "d": "2026 Dec 12",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43180420/"
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187642/"
    },
    {
-    "t": "Association between Longitudinal Changes in Contrast Sensitivity and Visual Field Progression in Glaucoma",
-    "src": "Ophthalmology Glaucoma",
-    "d": "2026 Dec 12",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43180166/"
-   },
-   {
-    "t": "Toxicity of all-trans-retinal to the retina",
-    "src": "Progress in Retinal and Eye Research",
-    "d": "2026 Dec 12",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43180009/"
-   },
-   {
-    "t": "Matched cohort comparison of primary laser vs primary anti-VEGF and deferred laser in the treatment of retinopathy of prematurity",
-    "src": "Eye",
-    "d": "2026 Dec 11",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173235/"
-   },
-   {
-    "t": "Associations of TyG composite indices and TG/HDL-C ratio with incident age-related macular degeneration: a prospective cohort study",
+    "t": "Consensus-based recommendations for perioperative management in cataract surgery: focus on inflammation and infection risk",
     "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 11",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172923/"
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187290/"
+   },
+   {
+    "t": "Baseline ophthalmic and systemic characteristics of a prospective non-arteritic anterior ischaemic optic neuropathy cohort",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187289/"
+   },
+   {
+    "t": "Efficacy of atropine eye drops for myopia control in children: a meta-analysis of randomised controlled trials",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187288/"
+   },
+   {
+    "t": "International consensuses on low-concentration atropine for myopia control by the Academy of Asia-Pacific Professors of Ophthalmology (AAPPO) and the Asia-Pacific Myopia Society (APMS)",
+    "src": "Asia-Pacific Journal of Ophthalmology",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186886/"
+   },
+   {
+    "t": "Outcomes of vision, refraction, binocular functional vision and satisfaction evaluation in patients undergoing cataract surgery with light adjustable lens implantation: A real-world data analysis of a large case series",
+    "src": "Asia-Pacific Journal of Ophthalmology",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186885/"
    }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-14T09:48+00:00",
+ "checked": "2026-12-15T15:53+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,12 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "Reliability and interdevice agreement of corneal lesion measurements with three anterior segment OCT devices in infectious keratitis",
+    "src": "Graefe's Archive",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181590/"
+   },
    {
     "t": "Keratocyte progenitor cells govern corneal stromal maturation and regenerative wound healing",
     "src": "The Ocular Surface",
@@ -136,15 +142,21 @@
     "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 8",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43154219/"
-   },
-   {
-    "t": "Longitudinal changes in corneal layer thickness following netarsudil initiation in primary open-angle glaucoma: An anterior segment OCT study",
-    "src": "Graefe's Archive",
-    "d": "2026 Dec 8",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43149772/"
    }
   ],
   "glaucoma": [
+   {
+    "t": "Retinal structure-vascular patterns differentiate primary open-angle glaucoma from Alzheimer's disease and carotid artery stenosis",
+    "src": "Retina",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184032/"
+   },
+   {
+    "t": "Association of Baseline Characteristics and Intraocular Pressure Elevation Following Dexamethasone Implant in Phase 3 MEAD Studies",
+    "src": "Retina",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184026/"
+   },
    {
     "t": "Revisiting the Link Between Age-related Macular Degeneration and Glaucoma",
     "src": "Survey of Ophthalmology",
@@ -168,21 +180,33 @@
     "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 11",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43172426/"
-   },
-   {
-    "t": "Helicobacter pylori Infection Is Not Associated with Glaucoma: A Large-Scale Retrospective Cohort Study",
-    "src": "Ophthalmology Glaucoma",
-    "d": "2026 Dec 10",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43166600/"
-   },
-   {
-    "t": "Computational multispectral-informed deep learning for predicting functional and structural changes in glaucoma from color fundus photographs",
-    "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43160432/"
    }
   ],
   "medret": [
+   {
+    "t": "Comparing Wide-field Swept-Source OCT Angiography and Ultra-Widefield Fluorescein Angiography for Characterizing Neovascular Lesions in Diabetic Retinopathy",
+    "src": "Retina",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184036/"
+   },
+   {
+    "t": "Visual Acuity and Quality of Life Outcomes Following SING IMT Implantation in End-Stage Age-Related Macular Degeneration",
+    "src": "Retina",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184034/"
+   },
+   {
+    "t": "Subclinical Macular and Peripapillary Microvascular Alterations in Fellow Eyes of Unilateral Retinal Vein Occlusion: A Multilayer OCTA and Morphometric Analysis",
+    "src": "Retina",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184030/"
+   },
+   {
+    "t": "The Impact of Natural Deceleration on Predicting Geographic Atrophy",
+    "src": "Retina",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184029/"
+   },
    {
     "t": "Revisiting the Link Between Age-related Macular Degeneration and Glaucoma",
     "src": "Survey of Ophthalmology",
@@ -194,33 +218,21 @@
     "src": "Eye",
     "d": "2026 Dec 11",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43173235/"
-   },
-   {
-    "t": "Associations of TyG composite indices and TG/HDL-C ratio with incident age-related macular degeneration: a prospective cohort study",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 11",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172923/"
-   },
-   {
-    "t": "Venous overcrossing at the causative arteriovenous crossing is associated with vitreous hemorrhage in branch retinal vein occlusion",
-    "src": "Graefe's Archive",
-    "d": "2026 Dec 11",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43167424/"
-   },
-   {
-    "t": "Neurodevelopmental Outcomes After Anti-VEGF vs Laser for Retinopathy of Prematurity",
-    "src": "Ophthalmology",
-    "d": "2026 Dec 10",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43166801/"
-   },
-   {
-    "t": "Eligibility Criteria and Participant Demographics and Exclusion Risk in Diabetic Macular Edema Trials",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 10",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43165198/"
    }
   ],
   "vr": [
+   {
+    "t": "International consensuses on epiretinal membrane (ERM) by the Academia Retina Internationalis (ARI), the Asia-Pacific Vitreo-retina Society (APVRS), and the Academy of Asia-Pacific Professors of Ophthalmology (AAPPO)",
+    "src": "Asia-Pacific Journal of Ophthalmology",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186884/"
+   },
+   {
+    "t": "Successful Macular Hole Repair is Associated with Neighborhood Socioeconomic Status",
+    "src": "Retina",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184038/"
+   },
    {
     "t": "Anterior versus Pars Plana Vitrectomy During Yamane Intrascleral Haptic Fixation in Eyes with Traumatic Lens Dislocation or Aphakia with Vitreous Loss: A Multicenter Study in High-Risk Eyes",
     "src": "Retina",
@@ -244,21 +256,15 @@
     "src": "Acta Ophthalmologica",
     "d": "2026 Dec 8",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43152702/"
-   },
-   {
-    "t": "Retinal detachment in retinitis pigmentosa: A systematic review",
-    "src": "Survey of Ophthalmology",
-    "d": "2026 Dec 6",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43144738/"
-   },
-   {
-    "t": "Retinal reflectivity and choroidal vascularity index as structural biomarkers in idiopathic epiretinal membrane",
-    "src": "Graefe's Archive",
-    "d": "2026 Dec 3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43127065/"
    }
   ],
   "neuro": [
+   {
+    "t": "Baseline ophthalmic and systemic characteristics of a prospective non-arteritic anterior ischaemic optic neuropathy cohort",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187289/"
+   },
    {
     "t": "Risk of Ischemic Optic Neuropathy after Routine Cataract Surgery: A Nationwide Study",
     "src": "Ophthalmology",
@@ -288,15 +294,21 @@
     "src": "IOVS",
     "d": "2026 Nov 2",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43062419/"
-   },
-   {
-    "t": "Topographic Ellipsoid Zone Reflectivity in Hereditary Optic Neuropathies",
-    "src": "IOVS",
-    "d": "2026 Nov 2",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43062418/"
    }
   ],
   "paeds": [
+   {
+    "t": "Efficacy of atropine eye drops for myopia control in children: a meta-analysis of randomised controlled trials",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187288/"
+   },
+   {
+    "t": "International consensuses on low-concentration atropine for myopia control by the Academy of Asia-Pacific Professors of Ophthalmology (AAPPO) and the Asia-Pacific Myopia Society (APMS)",
+    "src": "Asia-Pacific Journal of Ophthalmology",
+    "d": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186886/"
+   },
    {
     "t": "Matched cohort comparison of primary laser vs primary anti-VEGF and deferred laser in the treatment of retinopathy of prematurity",
     "src": "Eye",
@@ -320,20 +332,8 @@
     "src": "Ophthalmology",
     "d": "2026 Dec 10",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43166801/"
-   },
-   {
-    "t": "Fundus image-based deep learning algorithm for early childhood myopia detection in a real-world population study",
-    "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43160433/"
-   },
-   {
-    "t": "Different patterns of Association of Stereopsis and Interocular Suppression in Amblyopia and Strabismus",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 8",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43154220/"
    }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
  }
 }
