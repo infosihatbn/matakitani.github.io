@@ -2,6 +2,12 @@
  "news": {
   "items": [
    {
+    "t": "Good air quality holds across the Sultanate",
+    "src": "Borneo Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBodDBhd2NoRU9PaWlqSlVKaTRWX2U2Vmk1Wi1YUi1iVTdDeUUybXdRblhtQ2lMR3RUMGhDQlVoSDJjWk85WnNHVm1vSi02SEZERDFRUFJxNGxHVllhTDNVaDZnenZrRkY4U1pqVGlGSjNLSlpmeVZIeWlWXzhGWVE?oc=5",
+    "d": "2026-12-19"
+   },
+   {
     "t": "Health Ministry warns against Perfect Skin Extra Strength Toner",
     "src": "The Star",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0FoX3gtLUxGMG5WUmZyeF9UMC0zVWVWUkp0SndLV0c2dzN1eFlGRV8xR2FhOXphcXBNRTU2a1lKd2pXMFJNYUF2WUFJUTNyb2pramlycnF5WG95eGo3c3VYUlVRajlwVWVnX1N2VG1PRmtnSVR2dFZDX1BIRkVibGpFTmhQTW9zNHZuQUNJdTRSSzN6WjE4MjFnS05SanM3d2tOeHlQR1U5V0Ixa2JqQURUQQ?oc=5",
@@ -30,56 +36,50 @@
     "src": "Borneo Bulletin",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQmtneTVkcFpGRVZ6c3FNUWpUbklvTnI4V0xtcXFhQ0tOVkxNd040N2R2UkFiT0xQMktITF9jeTI5c3R2Tk5RQnNxcDV2b1hGbk9hSmtSakNMU29BQW9jblo2SWZBcmxRbHZXLVZfbFRZTEQ1UkRvanY3OUQ1UmQ3YnR3aTJUMEJfM25jX1g2cnhrcUtTNFIxVG1tdjFKZGk2anhVMk1HUmVPcWlr?oc=5",
     "d": "2026-12-16"
-   },
-   {
-    "t": "Police probe alleged medical negligence after boy, 17, dies at Kulim Hospital",
-    "src": "NST Online",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdEJtcTJLOVh0aU42VWY2MEdIeGw5cS1lMHZ6RU5BR3hZLXg2eG92ZFh2RnZ0dkJMa3FxZF9XSEdyT2hmTktvaGZtcjRVZ1gzQVpnUFZsRTd5NG1obi1hcmx6MHIxNkFhOEJTbmp6dFM5Mlpvd3lpYjA2aDA3VlNsZ3VBZUQwOUhFeS1ubzNMaS1vX3FqdmhsVy01U3hSdF9XUlVEQ3B6WEZ5ZVJRMHhsQUZYR0phb1g5OTBCNWFaVWh1bXppS18w0gG6AUFVX3lxTE5ZM3NOLW1SeGt2N2hiem5ZSGlnUGF1eE9zMVFvdVVJWWxqNkJrM0NMNFl3S0ZvTlkyTC1DSW9nNENJdTFaTnFfemtsVldJeVlTS1RnQnF0X0R1Z2NSSUdZRzZKanFzcnk4eU5vaUtJZUpYc1ZUTF9YYzNJSy1majVNbkhaR0lRbXpXWll5M1lmbGdqQ2t1dUVJYVFYX1pERUNacU41X2JWU0Zwc3hOU2R0WGRENEpCNFRlQQ?oc=5",
-    "d": "2026-12-15"
    }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
  },
  "sea": {
   "items": [
    {
-    "t": "Late-Phase Indocyanine Green Angiography Hypofluorescent Lesions as Predictors of Recurrence and Macular Neovascularization in Central Serous Chorioretinopathy - MICRoN Report Number 31",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43205860/"
-   },
-   {
-    "t": "Early-onset high myopia: prevalence, progression, risk factors, structural, and functional associations",
+    "t": "Generative AI for ophthalmic imaging: A scoping review",
     "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43205651/"
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212159/"
    },
    {
-    "t": "Trends in hospital-managed retinal vein occlusion in Denmark",
-    "src": "Acta Ophthalmologica",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43203811/"
+    "t": "Development and external validation of a preoperative prediction model for 12-month retinal redetachment after silicone oil tamponade in rhegmatogenous retinal detachment",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212086/"
    },
    {
-    "t": "Hydroxyapatite Filler-Induced Ophthalmic Artery Occlusion",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43203466/"
+    "t": "Genetic risk score associated with chromosome 1 and 10 polymorphisms may not affect visual or anatomic response of neovascular age-related macular degeneration to anti-VEGF injections",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212085/"
    },
    {
-    "t": "Safety and Outcomes 3 Years After Subretinal Gene Therapy for Leber Congenital Amaurosis Type 1: Post Hoc Analysis of a Nonrandomized Clinical Trial",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43203454/"
+    "t": "Applied conversion equations for optical coherence tomography measurements of central subfield thickness and macular volume in diabetic maculopathy: the ACE-OCT study",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212084/"
    },
    {
-    "t": "Black Conjunctival Lesions in a 63-Year-Old Man",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43203452/"
+    "t": "Discovering rare retinal disease images across public and private datasets using foundation model-driven content-based image retrieval",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212083/"
+   },
+   {
+    "t": "Long-term Outcomes of Standalone Preserflo MicroShunt as the Primary Surgical Procedure: Five-year Results",
+    "src": "Ophthalmology Glaucoma",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211988/"
    }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-19T00:59+00:00",
+ "checked": "2026-12-20T00:22+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,12 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "The Role and Clinical Phenotyping of Peroxisome Proliferator-Activated Receptor-α (PPARα) in Corneas",
+    "src": "IOVS",
+    "d": "2026 Dec 8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210226/"
+   },
    {
     "t": "Associations of Menopause and Postmenopausal Hormone Use With Dry Eye Disease in the SICCA Cohort",
     "src": "Cornea",
@@ -136,15 +142,15 @@
     "src": "Graefe's Archive",
     "d": "2026 Dec 16",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43197218/"
-   },
-   {
-    "t": "Excimer Laser-Assisted Corneal Cross-linking for Progressive Keratoconus: A Systematic Review and Meta-analysis",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 15",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43192883/"
    }
   ],
   "glaucoma": [
+   {
+    "t": "Adult Refractive Shift and Risk of Suspect Glaucoma",
+    "src": "IOVS",
+    "d": "2026 Dec 7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210214/"
+   },
    {
     "t": "Retinal Vasculometry and Visual Field Loss in Primary Open Angle Glaucoma",
     "src": "J Glaucoma",
@@ -174,15 +180,21 @@
     "src": "Retina",
     "d": "2026 Dec 14",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43184026/"
-   },
-   {
-    "t": "Revisiting the link between age-related macular degeneration and glaucoma",
-    "src": "Survey of Ophthalmology",
-    "d": "2026 Dec 13",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43181362/"
    }
   ],
   "medret": [
+   {
+    "t": "Genetic risk score associated with chromosome 1 and 10 polymorphisms may not affect visual or anatomic response of neovascular age-related macular degeneration to anti-VEGF injections",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212085/"
+   },
+   {
+    "t": "A retrospective natural history study of geographic atrophy in East Asian patients",
+    "src": "Ophthalmology Retina",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211840/"
+   },
    {
     "t": "Late-Phase Indocyanine Green Angiography Hypofluorescent Lesions as Predictors of Recurrence and Macular Neovascularization in Central Serous Chorioretinopathy - MICRoN Report Number 31",
     "src": "American Journal of Ophthalmology",
@@ -206,21 +218,21 @@
     "src": "Eye",
     "d": "2026 Dec 15",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43193565/"
-   },
-   {
-    "t": "Changes in Diabetic Retinopathy Severity, Microaneurysms, and Hard Exudates Following Faricimab Treatment: A Multicenter Study",
-    "src": "Retina",
-    "d": "2026 Dec 15",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43190677/"
-   },
-   {
-    "t": "Comparing Wide-field Swept-Source OCT Angiography and Ultra-Widefield Fluorescein Angiography for Characterizing Neovascular Lesions in Diabetic Retinopathy",
-    "src": "Retina",
-    "d": "2026 Dec 14",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43184036/"
    }
   ],
   "vr": [
+   {
+    "t": "Development and external validation of a preoperative prediction model for 12-month retinal redetachment after silicone oil tamponade in rhegmatogenous retinal detachment",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212086/"
+   },
+   {
+    "t": "Metformin Associated With Decreased Proliferative Vitreoretinopathy After Retinal Detachment Repair",
+    "src": "IOVS",
+    "d": "2026 Dec 3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210230/"
+   },
    {
     "t": "Macular oedema in proliferative vitreoretinopathy-related retinal detachment: associated factors, prognosis and treatment",
     "src": "British Journal of Ophthalmology",
@@ -244,21 +256,21 @@
     "src": "Retina",
     "d": "2026 Dec 14",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43184038/"
-   },
-   {
-    "t": "Anterior versus Pars Plana Vitrectomy During Yamane Intrascleral Haptic Fixation in Eyes with Traumatic Lens Dislocation or Aphakia with Vitreous Loss: A Multicenter Study in High-Risk Eyes",
-    "src": "Retina",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43159649/"
-   },
-   {
-    "t": "Evaluation of Corneal Biomechanical Properties Using Corvis ST in Patients Undergoing Scleral Buckling for Rhegmatogenous Retinal Detachment",
-    "src": "Retina",
-    "d": "2026 Dec 9",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43159616/"
    }
   ],
   "neuro": [
+   {
+    "t": "Grading and correction of multiplanar anomalous head posture in infantile nystagmus syndrome by horizontal rectus muscle vertical transposition: a single-center experience",
+    "src": "J AAPOS",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211723/"
+   },
+   {
+    "t": "Motion-in-Depth Perception Following Optic Neuritis",
+    "src": "IOVS",
+    "d": "2026 Dec 10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210171/"
+   },
    {
     "t": "Drug-Associated Optic Neuropathy: A Population-Based Pharmacovigilance Study",
     "src": "J Neuro-Ophthalmology",
@@ -282,23 +294,29 @@
     "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 17",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43098452/"
-   },
-   {
-    "t": "OCT angiography and ocular Doppler biomarkers for predicting traumatic optic neuropathy after orbital fracture: a prospective randomized controlled study",
-    "src": "Graefe's Archive",
-    "d": "2026 Nov 25",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43078950/"
-   },
-   {
-    "t": "OCT RNFL Sector-Specific Analysis for Papilledema Detection: PHOMS or Drusen Coexistence in 41% of Cases Does Not Reverse Diagnostic Discrimination",
-    "src": "J Neuro-Ophthalmology",
-    "d": "2026 Nov 20",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43076157/"
    }
   ],
   "paeds": [
    {
-    "t": "Methodological Quality and Certainty of Evidence in Meta-analyses of Myopia-Control Interventions for Children and Adolescents: A Systematic Review",
+    "t": "International Consensuses on Orthokeratology in Myopia Control in Children by the Academy of Asia-Pacific Professors of Ophthalmology (AAPPO) and the Asia-Pacific Myopia Society (APMS)",
+    "src": "Asia-Pacific Journal of Ophthalmology",
+    "d": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211841/"
+   },
+   {
+    "t": "Pharmacokinetics and Safety of Gemcitabine Following Ophthalmic Artery Chemosurgery in the Swine Model: Toward Clinical Application in Retinoblastoma",
+    "src": "IOVS",
+    "d": "2026 Dec 8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210231/"
+   },
+   {
+    "t": "Decoding Retinoblastoma Through Multi-Omics Integration: From Molecular Pathways to Targeted Therapeutics",
+    "src": "IOVS",
+    "d": "2026 Dec 15",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210203/"
+   },
+   {
+    "t": "Methodological quality and certainty of evidence in meta-analyses of myopia-control interventions for children and adolescents: A systematic review",
     "src": "Asia-Pacific Journal of Ophthalmology",
     "d": "2026 Dec 16",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198860/"
@@ -314,26 +332,8 @@
     "src": "Ophthalmology Retina",
     "d": "2026 Dec 15",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192766/"
-   },
-   {
-    "t": "Efficacy of atropine eye drops for myopia control in children: a meta-analysis of randomised controlled trials",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 14",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43187288/"
-   },
-   {
-    "t": "International consensuses on low-concentration atropine for myopia control by the Academy of Asia-Pacific Professors of Ophthalmology (AAPPO) and the Asia-Pacific Myopia Society (APMS)",
-    "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Dec 14",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186886/"
-   },
-   {
-    "t": "Matched cohort comparison of primary laser vs primary anti-VEGF and deferred laser in the treatment of retinopathy of prematurity",
-    "src": "Eye",
-    "d": "2026 Dec 11",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43173235/"
    }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
  }
 }
