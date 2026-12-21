@@ -2,6 +2,18 @@
  "news": {
   "items": [
    {
+    "t": "Air quality remains good across all four districts",
+    "src": "Borneo Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVRib3ZqVy1IZHFNOTN2S1FHOTBjcDk2alpUU0NsWVpLY1BSblVSQUxyNWJYS1NuWWpaUGU5ckk4ZmV1aTdLNDFhY1lIcmZtV29KWkszTTBOSFVBWkNmTVR5OGNvbWhYOWNIaXRRNzZfY1BJX1NMVEhaMVFiU0xjRk13U3RNLVVqSW44?oc=5",
+    "d": "2026-12-20"
+   },
+   {
+    "t": "Turkey strongly supports ASEAN's vision: Brunei",
+    "src": "Yeni Safak English",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT1NlNHEwamxLUU83aVhPYmNkVkJnT21ueDA3UmdsZnJnUjNRbTdIX2NJOTFXbkd1X05hR01jS0gtUTZScjF4Mmh6TWp3c1o5VjAzNVBrYWFhQ2NLRmhQU2t4LThFeFg1MERlQlpFTzhITmx2QlA0LW1idnd1RkJvRFZCRlJ1ZlpEQ2VkLWpHOA?oc=5",
+    "d": "2026-12-19"
+   },
+   {
     "t": "Good air quality holds across the Sultanate",
     "src": "Borneo Bulletin",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBodDBhd2NoRU9PaWlqSlVKaTRWX2U2Vmk1Wi1YUi1iVTdDeUUybXdRblhtQ2lMR3RUMGhDQlVoSDJjWk85WnNHVm1vSi02SEZERDFRUFJxNGxHVllhTDNVaDZnenZrRkY4U1pqVGlGSjNLSlpmeVZIeWlWXzhGWVE?oc=5",
@@ -24,62 +36,50 @@
     "src": "Borneo Bulletin",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGhENHU1ZHpzRTI1SDFCSThlWlJ6d2NPM0hWLUFReWZYNURaM0ZnYlAweThSLTJ1Y3lQWWhtSzNEMFpPOUkxbkRia05HS1QzbTgyU2U4alBaX0VBaGVNdmZJUlQ5N0tzRC1wY2FNbjZHMWJra3NwLWVGNnNVMXllM2NB?oc=5",
     "d": "2026-12-18"
-   },
-   {
-    "t": "Sarawak Police, Brunei narcotics bureau eye tighter cross-border security cooperation against drug crimes",
-    "src": "DayakDaily",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaGNhWllTZEdPRTA4VHNDcDF4cWw1QW9rRkg5MldvRE1Na1ctX2FQNWk5ZWM1Si1nVEI2blp6N1FtT1RVQVdYRHNqSWpMbXluNVpZdWNrTHU2a3E1Ty01YmtBMjV3cWFQS285VWVOWHBJS0k1M2xuNkNaZDk4UnZ6akpnejBUeFFxTVdXUFhiUk1kM2h4U3FkRHlNWXZINVM5eVZOVUVOVWU3S0E0d3hwSlhRRjNNVFpydkZOWnY1LTBhMmw4aFVn?oc=5",
-    "d": "2026-12-16"
-   },
-   {
-    "t": "Hibiscus EP (Brunei) B.V. supports community health through blood donation drive",
-    "src": "Borneo Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQmtneTVkcFpGRVZ6c3FNUWpUbklvTnI4V0xtcXFhQ0tOVkxNd040N2R2UkFiT0xQMktITF9jeTI5c3R2Tk5RQnNxcDV2b1hGbk9hSmtSakNMU29BQW9jblo2SWZBcmxRbHZXLVZfbFRZTEQ1UkRvanY3OUQ1UmQ3YnR3aTJUMEJfM25jX1g2cnhrcUtTNFIxVG1tdjFKZGk2anhVMk1HUmVPcWlr?oc=5",
-    "d": "2026-12-16"
    }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
  },
  "sea": {
   "items": [
    {
-    "t": "Generative AI for ophthalmic imaging: A scoping review",
-    "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43212159/"
+    "t": "Efficacy of gonioscopy-assisted transluminal trabeculotomy in different stages of pseudoexfoliation glaucoma: A prospective study",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 19",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216003/"
    },
    {
-    "t": "Development and external validation of a preoperative prediction model for 12-month retinal redetachment after silicone oil tamponade in rhegmatogenous retinal detachment",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43212086/"
+    "t": "Refining metastatic risk stratification in uveal melanoma: Chromosome 8p loss and a context-dependent prognostic role of GNA11 mutations",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 19",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216001/"
    },
    {
-    "t": "Genetic risk score associated with chromosome 1 and 10 polymorphisms may not affect visual or anatomic response of neovascular age-related macular degeneration to anti-VEGF injections",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43212085/"
+    "t": "Demographic cohort dynamics shape future cataract surgery volumes: A population-based projection study",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 19",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215977/"
    },
    {
-    "t": "Applied conversion equations for optical coherence tomography measurements of central subfield thickness and macular volume in diabetic maculopathy: the ACE-OCT study",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43212084/"
+    "t": "Integrative Metabolomic and Genetic Analyses Implicate Sphingomyelin in Primary Open-Angle Glaucoma through Intraocular Pressure",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214898/"
    },
    {
-    "t": "Discovering rare retinal disease images across public and private datasets using foundation model-driven content-based image retrieval",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43212083/"
+    "t": "Danicopan for Geographic Atrophy Secondary to Age-Related Macular Degeneration: Results from the Phase II Randomized OnwarD Trial",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214888/"
    },
    {
-    "t": "Long-term Outcomes of Standalone Preserflo MicroShunt as the Primary Surgical Procedure: Five-year Results",
-    "src": "Ophthalmology Glaucoma",
-    "d": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43211988/"
+    "t": "Performance of Automated Anterior Segment OCT-Based Quantitative Imaging in Adult Anterior Chamber Inflammation",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214879/"
    }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-20T00:22+00:00",
+ "checked": "2026-12-21T00:52+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,18 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "A Novel Ocular Role for Draxin: Mediating Trophic and Neuroregenerative Effects in Corneal Wound Healing",
+    "src": "The Ocular Surface",
+    "d": "2026 Dec 19",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216800/"
+   },
+   {
+    "t": "Corneal edema across pathologies: shared mechanisms, multimodal imaging, and disease-specific management",
+    "src": "The Ocular Surface",
+    "d": "2026 Dec 19",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216799/"
+   },
    {
     "t": "The Role and Clinical Phenotyping of Peroxisome Proliferator-Activated Receptor-α (PPARα) in Corneas",
     "src": "IOVS",
@@ -130,21 +142,27 @@
     "src": "British Journal of Ophthalmology",
     "d": "2026 Dec 16",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198965/"
-   },
-   {
-    "t": "Transient receptor potential channels form a dynamic network to control corneal homeostasis and pain",
-    "src": "Survey of Ophthalmology",
-    "d": "2026 Dec 16",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198677/"
-   },
-   {
-    "t": "Mydriasis-induced spatial dynamics of the pupil center relative to the corneal vertex: an SS-OCT and multi-task learning study",
-    "src": "Graefe's Archive",
-    "d": "2026 Dec 16",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43197218/"
    }
   ],
   "glaucoma": [
+   {
+    "t": "Efficacy of gonioscopy-assisted transluminal trabeculotomy in different stages of pseudoexfoliation glaucoma: A prospective study",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 19",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216003/"
+   },
+   {
+    "t": "Integrative Metabolomic and Genetic Analyses Implicate Sphingomyelin in Primary Open-Angle Glaucoma through Intraocular Pressure",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214898/"
+   },
+   {
+    "t": "Increased Prevalence of Intraretinal Fluid and Schisis and Worse Visual Acuity after Membrane Peel Surgery among Patients with Glaucoma",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214558/"
+   },
    {
     "t": "Adult Refractive Shift and Risk of Suspect Glaucoma",
     "src": "IOVS",
@@ -162,27 +180,21 @@
     "src": "Graefe's Archive",
     "d": "2026 Dec 16",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43193694/"
-   },
-   {
-    "t": "Trabecular Meshwork Architecture in Neonatal Sturge-Weber Syndrome-associated Glaucoma: An Anterior Segment OCT study",
-    "src": "Ophthalmology Glaucoma",
-    "d": "2026 Dec 15",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43192729/"
-   },
-   {
-    "t": "Retinal structure-vascular patterns differentiate primary open-angle glaucoma from Alzheimer's disease and carotid artery stenosis",
-    "src": "Retina",
-    "d": "2026 Dec 14",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43184032/"
-   },
-   {
-    "t": "Association of Baseline Characteristics and Intraocular Pressure Elevation Following Dexamethasone Implant in Phase 3 MEAD Studies",
-    "src": "Retina",
-    "d": "2026 Dec 14",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43184026/"
    }
   ],
   "medret": [
+   {
+    "t": "Danicopan for Geographic Atrophy Secondary to Age-Related Macular Degeneration: Results from the Phase II Randomized OnwarD Trial",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214888/"
+   },
+   {
+    "t": "Changes in Choroidal Thickness between Sitting and Supine Positions in Patients with Central Serous Chorioretinopathy",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214561/"
+   },
    {
     "t": "Genetic risk score associated with chromosome 1 and 10 polymorphisms may not affect visual or anatomic response of neovascular age-related macular degeneration to anti-VEGF injections",
     "src": "British Journal of Ophthalmology",
@@ -206,18 +218,6 @@
     "src": "Acta Ophthalmologica",
     "d": "2026 Dec 17",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43203811/"
-   },
-   {
-    "t": "Pascal short-pulse duration plus subthreshold endpoint management laser techniques for central serous chorioretinopathy. A retrospective study",
-    "src": "Graefe's Archive",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43199665/"
-   },
-   {
-    "t": "Imaging biomarkers in the management of neovascular age-related macular degeneration - consensus from an expert panel",
-    "src": "Eye",
-    "d": "2026 Dec 15",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43193565/"
    }
   ],
   "vr": [
@@ -334,6 +334,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192766/"
    }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
  }
 }
