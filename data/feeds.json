@@ -2,6 +2,18 @@
  "news": {
   "items": [
    {
+    "t": "105-vehicle Convoy Brings Aid, Healthcare To Remote Baram Village",
+    "src": "Sarawak Tribune",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVpJa1VDNGx0OVZWWmhRYzF6Q0x4WHNmUElCTDI1aEV4YW5fNEpnb1dFMjNzaTBER05KUGUzOUYyR2cxeER0X3p5VWlxaUR6dDgxZ1ZtbWluMlRRcVF3SjZqRW9Dc01kOHBzSVFKOHlwVEU2WjVFa2Q2Z0p5LWRXcGt0dkpja2RvbVJMTEhOY01DakZTV3J4QVR3T0c?oc=5",
+    "d": "2026-12-21"
+   },
+   {
+    "t": "From janitor to clinic co-owner: Filipino vet shares how he started over in Dubai",
+    "src": "The Global Filipino Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzY5azVoOU50WlVnQWgtcG9pZUYtSGQxb0xtTFltb3JOMDRhZ3V3TkY2UGJLRkpUYmpMaTBGU2IxdDBfRG9Vb3p2NjhSTDRoZmRnQnJSLTRJM2wyYkdEMENnTmkwOHFpRWhwbDFQU0p5UFJFQ2dUeXpJbTlpVUxqZnBqMTZta21mRVdwZUV5bTlIM2x1aFpaUlVKMkFGbm10Rm1pRFl4YmlOMEVKNC1EUlpXbzFWemJrb1VF?oc=5",
+    "d": "2026-12-21"
+   },
+   {
     "t": "Air quality remains good across all four districts",
     "src": "Borneo Bulletin",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVRib3ZqVy1IZHFNOTN2S1FHOTBjcDk2alpUU0NsWVpLY1BSblVSQUxyNWJYS1NuWWpaUGU5ckk4ZmV1aTdLNDFhY1lIcmZtV29KWkszTTBOSFVBWkNmTVR5OGNvbWhYOWNIaXRRNzZfY1BJX1NMVEhaMVFiU0xjRk13U3RNLVVqSW44?oc=5",
@@ -24,21 +36,9 @@
     "src": "The Star",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0FoX3gtLUxGMG5WUmZyeF9UMC0zVWVWUkp0SndLV0c2dzN1eFlGRV8xR2FhOXphcXBNRTU2a1lKd2pXMFJNYUF2WUFJUTNyb2pramlycnF5WG95eGo3c3VYUlVRajlwVWVnX1N2VG1PRmtnSVR2dFZDX1BIRkVibGpFTmhQTW9zNHZuQUNJdTRSSzN6WjE4MjFnS05SanM3d2tOeHlQR1U5V0Ixa2JqQURUQQ?oc=5",
     "d": "2026-12-18"
-   },
-   {
-    "t": "Malaysia Digital Arrival Card adds health declaration from 1 Jan",
-    "src": "Citizens Journal Malaysia",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTW1MM2U1VEVnUmluQU5iaVRvY0xPNmpLTFpvWHZZMzYtQXVMWHU2M3A5N2MyNmlOWDhiNkN4MG9HaVRETy1XbnRTV1R3Q3c2WHpWMlA3QTRMLVlhdzcyQ3J5X016TlJvaGtuYUhGVEhXTXJaWUV0MDR3QWlTdmRubE10QjBvUnNZSlZZZkdEUQ?oc=5",
-    "d": "2026-12-18"
-   },
-   {
-    "t": "Air quality remains good as showers ease haze",
-    "src": "Borneo Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGhENHU1ZHpzRTI1SDFCSThlWlJ6d2NPM0hWLUFReWZYNURaM0ZnYlAweThSLTJ1Y3lQWWhtSzNEMFpPOUkxbkRia05HS1QzbTgyU2U4alBaX0VBaGVNdmZJUlQ5N0tzRC1wY2FNbjZHMWJra3NwLWVGNnNVMXllM2NB?oc=5",
-    "d": "2026-12-18"
    }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "sea": {
   "items": [
@@ -79,7 +79,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43214879/"
    }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-21T00:52+00:00",
+ "checked": "2026-12-22T02:58+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,12 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "Intraoperative OCT-Guided Pneumodescemetopexy and Corneal Compression Sutures for Extensive Acute Corneal Hydrops",
+    "src": "Cornea",
+    "d": "2026 Dec 8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221808/"
+   },
    {
     "t": "A Novel Ocular Role for Draxin: Mediating Trophic and Neuroregenerative Effects in Corneal Wound Healing",
     "src": "The Ocular Surface",
@@ -136,12 +142,6 @@
     "src": "Cornea",
     "d": "2026 Dec 17",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43204467/"
-   },
-   {
-    "t": "Association of CTG18.1 repeat length with corneal structural severity, densitometric progression and keratoplasty risk in Fuchs endothelial corneal dystrophy",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 16",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198965/"
    }
   ],
   "glaucoma": [
@@ -260,6 +260,12 @@
   ],
   "neuro": [
    {
+    "t": "Association Between Visual Function and the Presence of a Molecular Genetic Diagnosis at Initial Presentation of Optic Neuropathy",
+    "src": "J Neuro-Ophthalmology",
+    "d": "2026 Dec 17",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221878/"
+   },
+   {
     "t": "Grading and correction of multiplanar anomalous head posture in infantile nystagmus syndrome by horizontal rectus muscle vertical transposition: a single-center experience",
     "src": "J AAPOS",
     "d": "2026 Dec 18",
@@ -288,12 +294,6 @@
     "src": "Ophthalmology",
     "d": "2026 Nov 28",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43110167/"
-   },
-   {
-    "t": "Nystagmus as a Key Determinant of Functional Vision and Eye-Related Quality of Life Impairment in Children Following Congenital Cataract Surgery in Northwest China",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43098452/"
    }
   ],
   "paeds": [
@@ -334,6 +334,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192766/"
    }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  }
 }
