@@ -2,10 +2,10 @@
  "news": {
   "items": [
    {
-    "t": "105-vehicle Convoy Brings Aid, Healthcare To Remote Baram Village",
-    "src": "Sarawak Tribune",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVpJa1VDNGx0OVZWWmhRYzF6Q0x4WHNmUElCTDI1aEV4YW5fNEpnb1dFMjNzaTBER05KUGUzOUYyR2cxeER0X3p5VWlxaUR6dDgxZ1ZtbWluMlRRcVF3SjZqRW9Dc01kOHBzSVFKOHlwVEU2WjVFa2Q2Z0p5LWRXcGt0dkpja2RvbVJMTEhOY01DakZTV3J4QVR3T0c?oc=5",
-    "d": "2026-12-21"
+    "t": "Pakistan, Brunei agree to deepen cooperation in fight against drug trafficking",
+    "src": "Dawn",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wWEItOXhRNVpFYlY2RlQ5WGprREI1RHVLV0g2dE9adWNkVUZ0cVlyNkRvNThtdDZfUWo1S0dKd3d1NFFNLVlGSw?oc=5",
+    "d": "2026-12-22"
    },
    {
     "t": "From janitor to clinic co-owner: Filipino vet shares how he started over in Dubai",
@@ -38,48 +38,48 @@
     "d": "2026-12-18"
    }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
  },
  "sea": {
   "items": [
    {
-    "t": "Efficacy of gonioscopy-assisted transluminal trabeculotomy in different stages of pseudoexfoliation glaucoma: A prospective study",
-    "src": "Acta Ophthalmologica",
-    "d": "2026 Dec 19",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43216003/"
-   },
-   {
-    "t": "Refining metastatic risk stratification in uveal melanoma: Chromosome 8p loss and a context-dependent prognostic role of GNA11 mutations",
-    "src": "Acta Ophthalmologica",
-    "d": "2026 Dec 19",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43216001/"
-   },
-   {
-    "t": "Demographic cohort dynamics shape future cataract surgery volumes: A population-based projection study",
-    "src": "Acta Ophthalmologica",
-    "d": "2026 Dec 19",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43215977/"
-   },
-   {
-    "t": "Integrative Metabolomic and Genetic Analyses Implicate Sphingomyelin in Primary Open-Angle Glaucoma through Intraocular Pressure",
+    "t": "Oral Interventions for Myopia Management: A Systematic Review",
     "src": "Ophthalmology Science",
     "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43214898/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225596/"
    },
    {
-    "t": "Danicopan for Geographic Atrophy Secondary to Age-Related Macular Degeneration: Results from the Phase II Randomized OnwarD Trial",
+    "t": "A Low-Level Visual Common Factor Explained by Drusen Thickness in Patients with Early to Intermediate Age-Related Macular Degeneration",
     "src": "Ophthalmology Science",
     "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43214888/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225204/"
    },
    {
-    "t": "Performance of Automated Anterior Segment OCT-Based Quantitative Imaging in Adult Anterior Chamber Inflammation",
+    "t": "Artificial Intelligence-Derived Layer-Specific OCT Biomarkers for Classification of Geographic Atrophy",
     "src": "Ophthalmology Science",
     "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43214879/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225198/"
+   },
+   {
+    "t": "Age-Related Macular Degeneration and Falls: A Systematic Review and Meta-Analysis",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225100/"
+   },
+   {
+    "t": "Full-Field Stimulus Test for Visual Function Assessment in Ultra-Low Vision with Retinitis Pigmentosa",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225097/"
+   },
+   {
+    "t": "Cell-free DNA profiling in aqueous humour: a potential tool for discriminating active from inactive retinoblastoma",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 21",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223664/"
    }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-22T02:58+00:00",
+ "checked": "2026-12-23T01:56+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,12 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "Comparative analysis of host transcriptomic responses induced by WT-exoU, ΔexoU, and WT-exoS Pseudomonas aeruginosa in a murine keratitis model",
+    "src": "The Ocular Surface",
+    "d": "2026 Dec 21",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223372/"
+   },
    {
     "t": "Intraoperative OCT-Guided Pneumodescemetopexy and Corneal Compression Sutures for Extensive Acute Corneal Hydrops",
     "src": "Cornea",
@@ -136,12 +142,6 @@
     "src": "Cornea",
     "d": "2026 Dec 15",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43204495/"
-   },
-   {
-    "t": "Assessment of Corneal Perforation in Microbial Keratitis Using Anterior Segment Optical Coherence Tomography: Findings From the METRIC Study",
-    "src": "Cornea",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204467/"
    }
   ],
   "glaucoma": [
@@ -184,6 +184,24 @@
   ],
   "medret": [
    {
+    "t": "A Low-Level Visual Common Factor Explained by Drusen Thickness in Patients with Early to Intermediate Age-Related Macular Degeneration",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225204/"
+   },
+   {
+    "t": "Artificial Intelligence-Derived Layer-Specific OCT Biomarkers for Classification of Geographic Atrophy",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225198/"
+   },
+   {
+    "t": "Age-Related Macular Degeneration and Falls: A Systematic Review and Meta-Analysis",
+    "src": "Ophthalmology Science",
+    "d": "2027 Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225100/"
+   },
+   {
     "t": "Danicopan for Geographic Atrophy Secondary to Age-Related Macular Degeneration: Results from the Phase II Randomized OnwarD Trial",
     "src": "Ophthalmology Science",
     "d": "2027 Jan",
@@ -200,24 +218,6 @@
     "src": "British Journal of Ophthalmology",
     "d": "2026 Dec 18",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43212085/"
-   },
-   {
-    "t": "A retrospective natural history study of geographic atrophy in East Asian patients",
-    "src": "Ophthalmology Retina",
-    "d": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43211840/"
-   },
-   {
-    "t": "Late-Phase Indocyanine Green Angiography Hypofluorescent Lesions as Predictors of Recurrence and Macular Neovascularization in Central Serous Chorioretinopathy - MICRoN Report Number 31",
-    "src": "American Journal of Ophthalmology",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43205860/"
-   },
-   {
-    "t": "Trends in hospital-managed retinal vein occlusion in Denmark",
-    "src": "Acta Ophthalmologica",
-    "d": "2026 Dec 17",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43203811/"
    }
   ],
   "vr": [
@@ -298,9 +298,15 @@
   ],
   "paeds": [
    {
-    "t": "International Consensuses on Orthokeratology in Myopia Control in Children by the Academy of Asia-Pacific Professors of Ophthalmology (AAPPO) and the Asia-Pacific Myopia Society (APMS)",
+    "t": "Cell-free DNA profiling in aqueous humour: a potential tool for discriminating active from inactive retinoblastoma",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 21",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223664/"
+   },
+   {
+    "t": "International consensuses on orthokeratology in myopia control in children by the academy of Asia-Pacific Professors of Ophthalmology (AAPPO) and the Asia-Pacific Myopia Society (APMS)",
     "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Dec 18",
+    "d": "2026 Dec 19",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43211841/"
    },
    {
@@ -326,14 +332,8 @@
     "src": "Asia-Pacific Journal of Ophthalmology",
     "d": "2026 Dec 16",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192772/"
-   },
-   {
-    "t": "Diagnostic Accuracy and Clinical Feasibility of Smartphone-Based Retinal Imaging for Retinopathy of Prematurity: A Systematic Review",
-    "src": "Ophthalmology Retina",
-    "d": "2026 Dec 15",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43192766/"
    }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
  }
 }
