@@ -38,48 +38,48 @@
     "d": "2026-12-18"
    }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  "sea": {
   "items": [
    {
-    "t": "Oral Interventions for Myopia Management: A Systematic Review",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43225596/"
+    "t": "Author Status and Large Language Model Evaluation of Ophthalmology Abstracts",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231477/"
    },
    {
-    "t": "A Low-Level Visual Common Factor Explained by Drusen Thickness in Patients with Early to Intermediate Age-Related Macular Degeneration",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43225204/"
+    "t": "Diversity of Editorial Boards of Eye Health Journals",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231468/"
    },
    {
-    "t": "Artificial Intelligence-Derived Layer-Specific OCT Biomarkers for Classification of Geographic Atrophy",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43225198/"
+    "t": "Multimodal Data for Foundational AI-Challenges and Opportunities",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231455/"
    },
    {
-    "t": "Age-Related Macular Degeneration and Falls: A Systematic Review and Meta-Analysis",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43225100/"
+    "t": "Differentiation of Ocular Surface Squamous Neoplasia From Pterygia Using a Tear Assay",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231454/"
    },
    {
-    "t": "Full-Field Stimulus Test for Visual Function Assessment in Ultra-Low Vision with Retinitis Pigmentosa",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43225097/"
+    "t": "Conjunctival Masses in Rosai-Dorfman Disease",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231439/"
    },
    {
-    "t": "Cell-free DNA profiling in aqueous humour: a potential tool for discriminating active from inactive retinoblastoma",
+    "t": "Aqueous humour ANGPTL4 is associated with persistent macular fluid in neovascular age-related macular degeneration despite anti-VEGF therapy: a cross-sectional biomarker study",
     "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 21",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223664/"
+    "d": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228563/"
    }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-23T01:56+00:00",
+ "checked": "2026-12-24T02:10+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,18 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "Differentiation of Ocular Surface Squamous Neoplasia From Pterygia Using a Tear Assay",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231454/"
+   },
+   {
+    "t": "For The Ocular Surface IL-33 Exerts Anti-HSV-1 Effects in the Cornea by Enhancing Macrophage IFN-β Secretion and Antigen Presentation",
+    "src": "The Ocular Surface",
+    "d": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228041/"
+   },
    {
     "t": "Comparative analysis of host transcriptomic responses induced by WT-exoU, ΔexoU, and WT-exoS Pseudomonas aeruginosa in a murine keratitis model",
     "src": "The Ocular Surface",
@@ -130,18 +142,6 @@
     "src": "The Ocular Surface",
     "d": "2026 Dec 19",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216799/"
-   },
-   {
-    "t": "The Role and Clinical Phenotyping of Peroxisome Proliferator-Activated Receptor-α (PPARα) in Corneas",
-    "src": "IOVS",
-    "d": "2026 Dec 8",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43210226/"
-   },
-   {
-    "t": "Associations of Menopause and Postmenopausal Hormone Use With Dry Eye Disease in the SICCA Cohort",
-    "src": "Cornea",
-    "d": "2026 Dec 15",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204495/"
    }
   ],
   "glaucoma": [
@@ -184,6 +184,12 @@
   ],
   "medret": [
    {
+    "t": "Aqueous humour ANGPTL4 is associated with persistent macular fluid in neovascular age-related macular degeneration despite anti-VEGF therapy: a cross-sectional biomarker study",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228563/"
+   },
+   {
     "t": "A Low-Level Visual Common Factor Explained by Drusen Thickness in Patients with Early to Intermediate Age-Related Macular Degeneration",
     "src": "Ophthalmology Science",
     "d": "2027 Jan",
@@ -212,12 +218,6 @@
     "src": "Ophthalmology Science",
     "d": "2027 Jan",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43214561/"
-   },
-   {
-    "t": "Genetic risk score associated with chromosome 1 and 10 polymorphisms may not affect visual or anatomic response of neovascular age-related macular degeneration to anti-VEGF injections",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 18",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43212085/"
    }
   ],
   "vr": [
@@ -232,6 +232,12 @@
     "src": "IOVS",
     "d": "2026 Dec 3",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210230/"
+   },
+   {
+    "t": "B-Cell/T-Cell Subset and Intravitreal Cytokine Analysis as Diagnostic Tools in Uveitis and Vitreoretinal Lymphoma",
+    "src": "IOVS",
+    "d": "2026 Dec 16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210179/"
    },
    {
     "t": "Macular oedema in proliferative vitreoretinopathy-related retinal detachment: associated factors, prognosis and treatment",
@@ -250,12 +256,6 @@
     "src": "Asia-Pacific Journal of Ophthalmology",
     "d": "2026 Dec 14",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43186884/"
-   },
-   {
-    "t": "Successful Macular Hole Repair is Associated with Neighborhood Socioeconomic Status",
-    "src": "Retina",
-    "d": "2026 Dec 14",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43184038/"
    }
   ],
   "neuro": [
@@ -286,7 +286,7 @@
    {
     "t": "Baseline ophthalmic and systemic characteristics of a prospective non-arteritic anterior ischaemic optic neuropathy cohort",
     "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 14",
+    "d": "2026 Dec 22",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43187289/"
    },
    {
@@ -334,6 +334,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192772/"
    }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  }
 }
