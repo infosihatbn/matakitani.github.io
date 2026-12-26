@@ -2,12 +2,6 @@
  "news": {
   "items": [
    {
-    "t": "Pakistan, Brunei exchange MoUs on combatting drug trafficking: PMO",
-    "src": "Dawn",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcld0YlJHcnZ0a2NINVBqWmR2X3Nxb1hxekNnTndkdVZKSjh3NlBCSmpFMGU5Nks5R3hJVlktWlRyd19jN1pyRW5OMTgyU3F0SlBBaUJDYkFhZVFYaC1IY1BHLWt2YjhBOXlQdmRSU0JteFVQRGZmTXhZcUU2a3FibXdYeWNOMVFBeGtxdEZPN2Myb01MM0x4R204X1o0RWc?oc=5",
-    "d": "2026-12-24"
-   },
-   {
     "t": "Guardian, JPW empower single mothers through women’s health programme",
     "src": "The Sun Malaysia",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbUo0WnB6MXhJeGZHTjdGaVBhRURWRjZ2Tmg4X09UZTRwcFhqdU9TeFlBZkRkdTJPVTdlS1U5cnp2OE8yNWFVWlNEQzVJbHI2Zmg0Rnl4M0tDdEpBSlFiZUlBNm1fbzdBN3lhS3ktN1otUFg5NEw4a3ZWcTFWOTlsblM3QkJwaUU1d3MyVEpKb1Bkc2hFNVk2eTVleFQ?oc=5",
@@ -17,12 +11,6 @@
     "t": "SIUT Plans Rs7.5 Billion Hospital in Kot Addu",
     "src": "UrduPoint",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3RJaVR0OXUxSVlEYmwtUzNyckMxUDJoelZUTFhxNU94S3p1dldZVFEyMWZyWkVOSWkyLU5NN3lWaWpKX2pxd21jTkpmM3dVRGgybERTR08zclVDVU9RczJyOTRYNDhldEU5SjBWaVhxRWtSNl9ZZUlYeWNzc3VXRXRlOHpMSEp5b1pzVw?oc=5",
-    "d": "2026-12-24"
-   },
-   {
-    "t": "Dera Ismail Khan Health Teams Set 90% Immunization Coverage Target",
-    "src": "UrduPoint",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd1p0OUxJeTZzMmttZTNYYUNsRTE0Q3p2bVY4S05BR2ZPU1lwOS03M0lZbmxZVzl1d3pId25pYU0xcmhJZzdDR3VaZTVGZXVvU0MtOWR5Y24zSzh4ZjdfS2RGbzhMODJmODNXSW5kR1Q0MXFRZ3ZEcF9FNnBDckZhcVcyRVBMMGYzaUJvemFHdjhac2FBT0QzQktR?oc=5",
     "d": "2026-12-24"
    },
    {
@@ -36,12 +24,30 @@
     "src": "Dawn",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wWEItOXhRNVpFYlY2RlQ5WGprREI1RHVLV0g2dE9adWNkVUZ0cVlyNkRvNThtdDZfUWo1S0dKd3d1NFFNLVlGSw?oc=5",
     "d": "2026-12-22"
+   },
+   {
+    "t": "From janitor to clinic co-owner: Filipino vet shares how he started over in Dubai",
+    "src": "The Global Filipino Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzY5azVoOU50WlVnQWgtcG9pZUYtSGQxb0xtTFltb3JOMDRhZ3V3TkY2UGJLRkpUYmpMaTBGU2IxdDBfRG9Vb3p2NjhSTDRoZmRnQnJSLTRJM2wyYkdEMENnTmkwOHFpRWhwbDFQU0p5UFJFQ2dUeXpJbTlpVUxqZnBqMTZta21mRVdwZUV5bTlIM2x1aFpaUlVKMkFGbm10Rm1pRFl4YmlOMEVKNC1EUlpXbzFWemJrb1VF?oc=5",
+    "d": "2026-12-21"
+   },
+   {
+    "t": "Air quality remains good across all four districts",
+    "src": "Borneo Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVRib3ZqVy1IZHFNOTN2S1FHOTBjcDk2alpUU0NsWVpLY1BSblVSQUxyNWJYS1NuWWpaUGU5ckk4ZmV1aTdLNDFhY1lIcmZtV29KWkszTTBOSFVBWkNmTVR5OGNvbWhYOWNIaXRRNzZfY1BJX1NMVEhaMVFiU0xjRk13U3RNLVVqSW44?oc=5",
+    "d": "2026-12-20"
    }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
  },
  "sea": {
   "items": [
+   {
+    "t": "Towards Generalizable Artificial Intelligence in Ophthalmology",
+    "src": "Progress in Retinal and Eye Research",
+    "d": "2026 Dec 24",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240627/"
+   },
    {
     "t": "Impact of GLP-1 Receptor Agonists and SGLT2 Inhibitors on Intravitreal Anti-VEGF Injection Burden: A Population-Based Cohort Study",
     "src": "Retina",
@@ -71,15 +77,9 @@
     "src": "JAMA Ophthalmology",
     "d": "2026 Dec 23",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43231468/"
-   },
-   {
-    "t": "Multimodal Data for Foundational AI-Challenges and Opportunities",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 23",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43231455/"
    }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
  },
  "bimj": {
   "items": [
@@ -98,11 +98,11 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-25T02:05+00:00",
+ "checked": "2026-12-26T01:59+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
-  "bimj": "failed: HTTPError: HTTP Error 404: Not Found",
+  "bimj": "failed: URLError: <urlopen error timed out>",
   "sub": "ok (cornea 6, glaucoma 6, medret 6, vr 6, neuro 6, paeds 6)"
  },
  "sub": {
@@ -334,6 +334,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198860/"
    }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
  }
 }
