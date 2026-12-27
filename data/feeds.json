@@ -20,12 +20,6 @@
     "d": "2026-12-24"
    },
    {
-    "t": "Pakistan, Brunei agree to deepen cooperation in fight against drug trafficking",
-    "src": "Dawn",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wWEItOXhRNVpFYlY2RlQ5WGprREI1RHVLV0g2dE9adWNkVUZ0cVlyNkRvNThtdDZfUWo1S0dKd3d1NFFNLVlGSw?oc=5",
-    "d": "2026-12-22"
-   },
-   {
     "t": "From janitor to clinic co-owner: Filipino vet shares how he started over in Dubai",
     "src": "The Global Filipino Magazine",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzY5azVoOU50WlVnQWgtcG9pZUYtSGQxb0xtTFltb3JOMDRhZ3V3TkY2UGJLRkpUYmpMaTBGU2IxdDBfRG9Vb3p2NjhSTDRoZmRnQnJSLTRJM2wyYkdEMENnTmkwOHFpRWhwbDFQU0p5UFJFQ2dUeXpJbTlpVUxqZnBqMTZta21mRVdwZUV5bTlIM2x1aFpaUlVKMkFGbm10Rm1pRFl4YmlOMEVKNC1EUlpXbzFWemJrb1VF?oc=5",
@@ -36,12 +30,30 @@
     "src": "Borneo Bulletin",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVRib3ZqVy1IZHFNOTN2S1FHOTBjcDk2alpUU0NsWVpLY1BSblVSQUxyNWJYS1NuWWpaUGU5ckk4ZmV1aTdLNDFhY1lIcmZtV29KWkszTTBOSFVBWkNmTVR5OGNvbWhYOWNIaXRRNzZfY1BJX1NMVEhaMVFiU0xjRk13U3RNLVVqSW44?oc=5",
     "d": "2026-12-20"
+   },
+   {
+    "t": "Good air quality holds across the Sultanate",
+    "src": "Borneo Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBodDBhd2NoRU9PaWlqSlVKaTRWX2U2Vmk1Wi1YUi1iVTdDeUUybXdRblhtQ2lMR3RUMGhDQlVoSDJjWk85WnNHVm1vSi02SEZERDFRUFJxNGxHVllhTDNVaDZnenZrRkY4U1pqVGlGSjNLSlpmeVZIeWlWXzhGWVE?oc=5",
+    "d": "2026-12-19"
    }
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "sea": {
   "items": [
+   {
+    "t": "Longitudinal change in subfoveal choroidal thickness during the first year of anti-VEGF treatment for neovascular age-related macular degeneration",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 26",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242425/"
+   },
+   {
+    "t": "Pathological high-risk factors for regional lymph node metastasis, distant metastasis and mortality of eyelid sebaceous carcinoma",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241963/"
+   },
    {
     "t": "Towards Generalizable Artificial Intelligence in Ophthalmology",
     "src": "Progress in Retinal and Eye Research",
@@ -65,21 +77,9 @@
     "src": "Ophthalmology Glaucoma",
     "d": "2026 Dec 23",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43234194/"
-   },
-   {
-    "t": "Author Status and Large Language Model Evaluation of Ophthalmology Abstracts",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 23",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43231477/"
-   },
-   {
-    "t": "Diversity of Editorial Boards of Eye Health Journals",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 23",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43231468/"
    }
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "bimj": {
   "items": [
@@ -98,11 +98,11 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-26T01:59+00:00",
+ "checked": "2026-12-27T01:08+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
-  "bimj": "failed: URLError: <urlopen error timed out>",
+  "bimj": "failed: HTTPError: HTTP Error 404: Not Found",
   "sub": "ok (cornea 6, glaucoma 6, medret 6, vr 6, neuro 6, paeds 6)"
  },
  "sub": {
@@ -184,6 +184,12 @@
   ],
   "medret": [
    {
+    "t": "Longitudinal change in subfoveal choroidal thickness during the first year of anti-VEGF treatment for neovascular age-related macular degeneration",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 26",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242425/"
+   },
+   {
     "t": "Impact of GLP-1 Receptor Agonists and SGLT2 Inhibitors on Intravitreal Anti-VEGF Injection Burden: A Population-Based Cohort Study",
     "src": "Retina",
     "d": "2026 Dec 24",
@@ -212,12 +218,6 @@
     "src": "Ophthalmology Science",
     "d": "2027 Jan",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225100/"
-   },
-   {
-    "t": "Danicopan for Geographic Atrophy Secondary to Age-Related Macular Degeneration: Results from the Phase II Randomized OnwarD Trial",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43214888/"
    }
   ],
   "vr": [
@@ -334,6 +334,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198860/"
    }
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  }
 }
