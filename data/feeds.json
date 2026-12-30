@@ -38,10 +38,28 @@
     "d": "2026-12-18"
    }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
  },
  "sea": {
   "items": [
+   {
+    "t": "Characterisation and clinical impact of hypertransmission alterations in neovascular age-related macular degeneration using en face OCT",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253125/"
+   },
+   {
+    "t": "Surgical Management of Full-Thickness Macular Holes Associated with Tractional Retinal Detachment: A Case Series and Structured Literature Review",
+    "src": "Retina",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253085/"
+   },
+   {
+    "t": "Clinical Outcomes of Motor Vehicle Accident-Associated Open Globe Injuries",
+    "src": "Retina",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253079/"
+   },
    {
     "t": "Trial End Points and Natural History in Patients with Bardet-Biedl Syndrome Type 10",
     "src": "Ophthalmology Science",
@@ -59,27 +77,9 @@
     "src": "Ophthalmology Science",
     "d": "2027 Feb",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43249137/"
-   },
-   {
-    "t": "Enhancing Explainability in Artificial Intelligence for Glaucoma Detection: Application of the ERIC Explainable Artificial Intelligence Framework",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43249096/"
-   },
-   {
-    "t": "Characterization of Reaction Time in Standard Automated Perimetry and Its Application to Reliability Assessment",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43249085/"
-   },
-   {
-    "t": "Neighborhood Deprivation Is Associated with Retinopathy of Prematurity Severity among High-Risk Preterm Infants",
-    "src": "Ophthalmology Science",
-    "d": "2027 Feb",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43248960/"
    }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-29T04:06+00:00",
+ "checked": "2026-12-30T02:22+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -184,6 +184,12 @@
   ],
   "medret": [
    {
+    "t": "Characterisation and clinical impact of hypertransmission alterations in neovascular age-related macular degeneration using en face OCT",
+    "src": "Acta Ophthalmologica",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253125/"
+   },
+   {
     "t": "Longitudinal change in subfoveal choroidal thickness during the first year of anti-VEGF treatment for neovascular age-related macular degeneration",
     "src": "Acta Ophthalmologica",
     "d": "2026 Dec 26",
@@ -198,7 +204,7 @@
    {
     "t": "Aqueous humour ANGPTL4 is associated with persistent macular fluid in neovascular age-related macular degeneration despite anti-VEGF therapy: a cross-sectional biomarker study",
     "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 22",
+    "d": "2026 Dec 28",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43228563/"
    },
    {
@@ -212,15 +218,15 @@
     "src": "Ophthalmology Science",
     "d": "2027 Jan",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225198/"
-   },
-   {
-    "t": "Age-Related Macular Degeneration and Falls: A Systematic Review and Meta-Analysis",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43225100/"
    }
   ],
   "vr": [
+   {
+    "t": "Surgical Management of Full-Thickness Macular Holes Associated with Tractional Retinal Detachment: A Case Series and Structured Literature Review",
+    "src": "Retina",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253085/"
+   },
    {
     "t": "Development and external validation of a preoperative prediction model for 12-month retinal redetachment after silicone oil tamponade in rhegmatogenous retinal detachment",
     "src": "British Journal of Ophthalmology",
@@ -250,15 +256,15 @@
     "src": "Acta Ophthalmologica",
     "d": "2026 Dec 16",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43196814/"
-   },
-   {
-    "t": "International consensuses on epiretinal membrane (ERM) by the Academia Retina Internationalis (ARI), the Asia-Pacific Vitreo-retina Society (APVRS), and the Academy of Asia-Pacific Professors of Ophthalmology (AAPPO)",
-    "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Nov-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186884/"
    }
   ],
   "neuro": [
+   {
+    "t": "Patients With Idiopathic Intracranial Hypertension Have an Earlier Mortality Rate Compared With Controls",
+    "src": "J Neuro-Ophthalmology",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253034/"
+   },
    {
     "t": "Association Between Visual Function and the Presence of a Molecular Genetic Diagnosis at Initial Presentation of Optic Neuropathy",
     "src": "J Neuro-Ophthalmology",
@@ -288,12 +294,6 @@
     "src": "British Journal of Ophthalmology",
     "d": "2026 Dec 22",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43187289/"
-   },
-   {
-    "t": "Risk of Ischemic Optic Neuropathy after Routine Cataract Surgery: A Nationwide Study",
-    "src": "Ophthalmology",
-    "d": "2026 Nov 28",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43110167/"
    }
   ],
   "paeds": [
@@ -334,6 +334,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210203/"
    }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
  }
 }
