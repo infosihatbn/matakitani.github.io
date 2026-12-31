@@ -20,6 +20,12 @@
     "d": "2026-12-20"
    },
    {
+    "t": "Air quality remains good as showers ease haze",
+    "src": "Borneo Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGhENHU1ZHpzRTI1SDFCSThlWlJ6d2NPM0hWLUFReWZYNURaM0ZnYlAweThSLTJ1Y3lQWWhtSzNEMFpPOUkxbkRia05HS1QzbTgyU2U4alBaX0VBaGVNdmZJUlQ5N0tzRC1wY2FNbjZHMWJra3NwLWVGNnNVMXllM2NB?oc=5",
+    "d": "2026-12-19"
+   },
+   {
     "t": "Good air quality holds across the Sultanate",
     "src": "Borneo Bulletin",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBodDBhd2NoRU9PaWlqSlVKaTRWX2U2Vmk1Wi1YUi1iVTdDeUUybXdRblhtQ2lMR3RUMGhDQlVoSDJjWk85WnNHVm1vSi02SEZERDFRUFJxNGxHVllhTDNVaDZnenZrRkY4U1pqVGlGSjNLSlpmeVZIeWlWXzhGWVE?oc=5",
@@ -30,56 +36,50 @@
     "src": "The Star",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0FoX3gtLUxGMG5WUmZyeF9UMC0zVWVWUkp0SndLV0c2dzN1eFlGRV8xR2FhOXphcXBNRTU2a1lKd2pXMFJNYUF2WUFJUTNyb2pramlycnF5WG95eGo3c3VYUlVRajlwVWVnX1N2VG1PRmtnSVR2dFZDX1BIRkVibGpFTmhQTW9zNHZuQUNJdTRSSzN6WjE4MjFnS05SanM3d2tOeHlQR1U5V0Ixa2JqQURUQQ?oc=5",
     "d": "2026-12-18"
-   },
-   {
-    "t": "Air quality remains good as showers ease haze",
-    "src": "Borneo Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGhENHU1ZHpzRTI1SDFCSThlWlJ6d2NPM0hWLUFReWZYNURaM0ZnYlAweThSLTJ1Y3lQWWhtSzNEMFpPOUkxbkRia05HS1QzbTgyU2U4alBaX0VBaGVNdmZJUlQ5N0tzRC1wY2FNbjZHMWJra3NwLWVGNnNVMXllM2NB?oc=5",
-    "d": "2026-12-18"
    }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  "sea": {
   "items": [
    {
-    "t": "Characterisation and clinical impact of hypertransmission alterations in neovascular age-related macular degeneration using en face OCT",
-    "src": "Acta Ophthalmologica",
+    "t": "Variants Identified in the Rhodopsin Gene",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257630/"
+   },
+   {
+    "t": "Comparing Types of Diabetic Retinopathy Screening",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257628/"
+   },
+   {
+    "t": "Congenital Cataract and Uveitis Associated With Spiroplasma ixodetis",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257612/"
+   },
+   {
+    "t": "Macular Neovascularization in CACNA1F-Related Retinopathy",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257610/"
+   },
+   {
+    "t": "Artificial Intelligence Meets Medicine-A Decade of Progress, Promises, and Perils",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257592/"
+   },
+   {
+    "t": "Timing of Vitrectomy and the Role of Anti-VEGF Therapy for Diabetic Vitreous Hemorrhage: A Systematic Review and Meta-Analysis",
+    "src": "Ophthalmology Retina",
     "d": "2026 Dec 29",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43253125/"
-   },
-   {
-    "t": "Surgical Management of Full-Thickness Macular Holes Associated with Tractional Retinal Detachment: A Case Series and Structured Literature Review",
-    "src": "Retina",
-    "d": "2026 Dec 29",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43253085/"
-   },
-   {
-    "t": "Clinical Outcomes of Motor Vehicle Accident-Associated Open Globe Injuries",
-    "src": "Retina",
-    "d": "2026 Dec 29",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43253079/"
-   },
-   {
-    "t": "Trial End Points and Natural History in Patients with Bardet-Biedl Syndrome Type 10",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43249242/"
-   },
-   {
-    "t": "Factors Associated with Retinal Aging in Chinese Adults: Insights from the China Kadoorie Biobank",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43249238/"
-   },
-   {
-    "t": "Longitudinal Outcomes of Choroidal Neovascularization in Eyes with Age-Related Scattered Hypofluorescent Spots on Late-Phase Indocyanine Green Angiography",
-    "src": "Ophthalmology Science",
-    "d": "2027 Feb",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43249137/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254333/"
    }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  "bimj": {
   "items": [
@@ -98,7 +98,7 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2026-12-30T02:22+00:00",
+ "checked": "2026-12-31T02:06+00:00",
  "status": {
   "news": "ok (6)",
   "sea": "ok (6)",
@@ -107,6 +107,24 @@
  },
  "sub": {
   "cornea": [
+   {
+    "t": "Age-Related Changes in Endothelial Cell Morphometry of the Central and Peripheral Corneal Endothelium",
+    "src": "Cornea",
+    "d": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257948/"
+   },
+   {
+    "t": "Five-Year Outcomes of Descemet Membrane Endothelial Keratoplasty for Irreversible Corneal Edema Secondary to Herpes Simplex Virus Endotheliitis",
+    "src": "Cornea",
+    "d": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257942/"
+   },
+   {
+    "t": "Diabetes Endothelial Keratoplasty Study: Donor and Donor Preparation Factors Impacting Lenticule Preparation Outcomes",
+    "src": "Cornea",
+    "d": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257922/"
+   },
    {
     "t": "Differentiation of Ocular Surface Squamous Neoplasia From Pterygia Using a Tear Assay",
     "src": "JAMA Ophthalmology",
@@ -124,24 +142,6 @@
     "src": "The Ocular Surface",
     "d": "2026 Dec 21",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43223372/"
-   },
-   {
-    "t": "Intraoperative OCT-Guided Pneumodescemetopexy and Corneal Compression Sutures for Extensive Acute Corneal Hydrops",
-    "src": "Cornea",
-    "d": "2026 Dec 8",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43221808/"
-   },
-   {
-    "t": "A novel ocular role for Draxin: Mediating trophic and neuroregenerative effects in corneal wound healing",
-    "src": "The Ocular Surface",
-    "d": "2026 Dec 19",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43216800/"
-   },
-   {
-    "t": "Corneal edema across pathologies: shared mechanisms, multimodal imaging, and disease-specific management",
-    "src": "The Ocular Surface",
-    "d": "2026 Dec 19",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43216799/"
    }
   ],
   "glaucoma": [
@@ -184,6 +184,24 @@
   ],
   "medret": [
    {
+    "t": "Comparing Types of Diabetic Retinopathy Screening",
+    "src": "JAMA Ophthalmology",
+    "d": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257628/"
+   },
+   {
+    "t": "Handheld retinal camera for diabetic retinopathy screening in remote areas: A systematic review and meta-analysis",
+    "src": "Survey of Ophthalmology",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254108/"
+   },
+   {
+    "t": "Qualitative OCT Biomarkers Predict Progression to Geographic Atrophy and Macular Neovascularization in Age-Related Macular Degeneration",
+    "src": "Ophthalmology Retina",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254334/"
+   },
+   {
     "t": "Characterisation and clinical impact of hypertransmission alterations in neovascular age-related macular degeneration using en face OCT",
     "src": "Acta Ophthalmologica",
     "d": "2026 Dec 29",
@@ -200,27 +218,15 @@
     "src": "Retina",
     "d": "2026 Dec 24",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43237333/"
-   },
-   {
-    "t": "Aqueous humour ANGPTL4 is associated with persistent macular fluid in neovascular age-related macular degeneration despite anti-VEGF therapy: a cross-sectional biomarker study",
-    "src": "British Journal of Ophthalmology",
-    "d": "2026 Dec 28",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43228563/"
-   },
-   {
-    "t": "A Low-Level Visual Common Factor Explained by Drusen Thickness in Patients with Early to Intermediate Age-Related Macular Degeneration",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43225204/"
-   },
-   {
-    "t": "Artificial Intelligence-Derived Layer-Specific OCT Biomarkers for Classification of Geographic Atrophy",
-    "src": "Ophthalmology Science",
-    "d": "2027 Jan",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43225198/"
    }
   ],
   "vr": [
+   {
+    "t": "Timing of Vitrectomy and the Role of Anti-VEGF Therapy for Diabetic Vitreous Hemorrhage: A Systematic Review and Meta-Analysis",
+    "src": "Ophthalmology Retina",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254333/"
+   },
    {
     "t": "Surgical Management of Full-Thickness Macular Holes Associated with Tractional Retinal Detachment: A Case Series and Structured Literature Review",
     "src": "Retina",
@@ -250,12 +256,6 @@
     "src": "British Journal of Ophthalmology",
     "d": "2026 Dec 16",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198966/"
-   },
-   {
-    "t": "Incidence of rhegmatogenous retinal detachment in Finland 2000-2022: A population-based, nationwide study",
-    "src": "Acta Ophthalmologica",
-    "d": "2026 Dec 16",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43196814/"
    }
   ],
   "neuro": [
@@ -298,6 +298,12 @@
   ],
   "paeds": [
    {
+    "t": "Retinoblastoma Occurs More Frequently in Boys than Girls: Evidence from Two Independent Worldwide Cohorts Including 9,913 Children",
+    "src": "Ophthalmology",
+    "d": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254239/"
+   },
+   {
     "t": "Neighborhood Deprivation Is Associated with Retinopathy of Prematurity Severity among High-Risk Preterm Infants",
     "src": "Ophthalmology Science",
     "d": "2027 Feb",
@@ -326,14 +332,8 @@
     "src": "IOVS",
     "d": "2026 Dec 8",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210231/"
-   },
-   {
-    "t": "Decoding Retinoblastoma Through Multi-Omics Integration: From Molecular Pathways to Targeted Therapeutics",
-    "src": "IOVS",
-    "d": "2026 Dec 15",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43210203/"
    }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  }
 }
