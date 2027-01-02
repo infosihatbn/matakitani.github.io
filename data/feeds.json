@@ -2,12 +2,6 @@
  "news": {
   "items": [
    {
-    "t": "Guardian, JPW empower single mothers through women’s health programme",
-    "src": "The Sun Malaysia",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbUo0WnB6MXhJeGZHTjdGaVBhRURWRjZ2Tmg4X09UZTRwcFhqdU9TeFlBZkRkdTJPVTdlS1U5cnp2OE8yNWFVWlNEQzVJbHI2Zmg0Rnl4M0tDdEpBSlFiZUlBNm1fbzdBN3lhS3ktN1otUFg5NEw4a3ZWcTFWOTlsblM3QkJwaUU1d3MyVEpKb1Bkc2hFNVk2eTVleFQ?oc=5",
-    "d": "2026-12-28"
-   },
-   {
     "t": "From janitor to clinic co-owner: Filipino vet shares how he started over in Dubai",
     "src": "The Global Filipino Magazine",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzY5azVoOU50WlVnQWgtcG9pZUYtSGQxb0xtTFltb3JOMDRhZ3V3TkY2UGJLRkpUYmpMaTBGU2IxdDBfRG9Vb3p2NjhSTDRoZmRnQnJSLTRJM2wyYkdEMENnTmkwOHFpRWhwbDFQU0p5UFJFQ2dUeXpJbTlpVUxqZnBqMTZta21mRVdwZUV5bTlIM2x1aFpaUlVKMkFGbm10Rm1pRFl4YmlOMEVKNC1EUlpXbzFWemJrb1VF?oc=5",
@@ -30,56 +24,50 @@
     "src": "Borneo Bulletin",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGhENHU1ZHpzRTI1SDFCSThlWlJ6d2NPM0hWLUFReWZYNURaM0ZnYlAweThSLTJ1Y3lQWWhtSzNEMFpPOUkxbkRia05HS1QzbTgyU2U4alBaX0VBaGVNdmZJUlQ5N0tzRC1wY2FNbjZHMWJra3NwLWVGNnNVMXllM2NB?oc=5",
     "d": "2026-12-19"
-   },
-   {
-    "t": "Health Ministry warns against Perfect Skin Extra Strength Toner",
-    "src": "The Star",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0FoX3gtLUxGMG5WUmZyeF9UMC0zVWVWUkp0SndLV0c2dzN1eFlGRV8xR2FhOXphcXBNRTU2a1lKd2pXMFJNYUF2WUFJUTNyb2pramlycnF5WG95eGo3c3VYUlVRajlwVWVnX1N2VG1PRmtnSVR2dFZDX1BIRkVibGpFTmhQTW9zNHZuQUNJdTRSSzN6WjE4MjFnS05SanM3d2tOeHlQR1U5V0Ixa2JqQURUQQ?oc=5",
-    "d": "2026-12-18"
    }
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
  },
  "sea": {
   "items": [
    {
-    "t": "Safety and Visual Outcomes of Scleral-Fixated Intraocular Lens and Intraocular Lens Exchange with Pars Plana Vitrectomy in the United States: A Systematic Review and Meta-Analysis",
-    "src": "Retina",
+    "t": "Associations between plasma zinc levels and myopia in childhood: stratified analyses by cod liver oil supplementation",
+    "src": "British Journal of Ophthalmology",
     "d": "2026 Dec 31",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43262342/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263614/"
    },
    {
-    "t": "Glucagon-Like Peptide-1 Receptor Agonists and Age-Related Macular Degeneration: A Review",
-    "src": "Retina",
+    "t": "Assessment of periocular basal cell carcinoma by in vivo multibeam optical coherence tomography",
+    "src": "British Journal of Ophthalmology",
     "d": "2026 Dec 31",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43262341/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263613/"
    },
    {
-    "t": "Delayed-Onset Macular Holes After Vitrectomy: The Role of High Myopia and Posterior Pole Deformation",
-    "src": "Retina",
+    "t": "Systemic immunosuppression in ophthalmology: A practical guide",
+    "src": "Survey of Ophthalmology",
     "d": "2026 Dec 31",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43262340/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263451/"
    },
    {
-    "t": "Choroidal Phenotype and Long-Term Prognosis of Acquired Vitelliform Lesions in Non-Neovascular AMD: A Comparative Longitudinal Study",
-    "src": "Retina",
+    "t": "Accuracy of Intraocular Lens Power Calculation Formulas and Axial Length Adjustments in Eyes With Axial Length of 35 mm or Longer",
+    "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 31",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43262334/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263407/"
    },
    {
-    "t": "In Vivo Characterization of Photoreceptor and Retinal Vascular Development in Pediatric Early-Onset Retinal Dystrophies",
-    "src": "Retina",
+    "t": "Optic Disc Size Is Associated With RNFL Distribution but Not RNFL Volume",
+    "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 31",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43262325/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263405/"
    },
    {
-    "t": "Indocyanine Green Angiography Washout Dynamics Predict Clinical Outcomes in Central Serous Chorioretinopathy",
-    "src": "Retina",
+    "t": "Ten-Year Outcome of Botulinum Toxin Treatment in Partially Accommodative Esotropia",
+    "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 31",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43262322/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263404/"
    }
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
  },
  "bimj": {
   "items": [
@@ -98,9 +86,9 @@
   ],
   "updated": "2026-12-07"
  },
- "checked": "2027-01-01T02:21+00:00",
+ "checked": "2027-01-02T02:22+00:00",
  "status": {
-  "news": "ok (6)",
+  "news": "ok (4)",
   "sea": "ok (6)",
   "bimj": "failed: HTTPError: HTTP Error 404: Not Found",
   "sub": "ok (cornea 6, glaucoma 6, medret 6, vr 6, neuro 6, paeds 6)"
@@ -146,6 +134,12 @@
   ],
   "glaucoma": [
    {
+    "t": "Incidence and Independent Correlates of Glaucoma-Related Adverse Events After Pediatric Cataract Surgery",
+    "src": "American Journal of Ophthalmology",
+    "d": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263401/"
+   },
+   {
     "t": "Comparative Risk of Nephrolithiasis in Patients with Glaucoma Treated with Methazolamide versus Acetazolamide",
     "src": "American Journal of Ophthalmology",
     "d": "2026 Dec 30",
@@ -174,15 +168,15 @@
     "src": "J Glaucoma",
     "d": "2026 Dec 2",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43237496/"
-   },
-   {
-    "t": "Racial and Ethnic Inequities in Affordability and Provider Interactions in Glaucoma Care",
-    "src": "J Glaucoma",
-    "d": "2026 Dec 2",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43237446/"
    }
   ],
   "medret": [
+   {
+    "t": "Enlargement Rates of Large Hypertransmission Defects in Age-Related Macular Degeneration Measured Using En Face OCT Imaging",
+    "src": "American Journal of Ophthalmology",
+    "d": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263403/"
+   },
    {
     "t": "Glucagon-Like Peptide-1 Receptor Agonists and Age-Related Macular Degeneration: A Review",
     "src": "Retina",
@@ -212,12 +206,6 @@
     "src": "IOVS",
     "d": "2026 Dec 21",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43258542/"
-   },
-   {
-    "t": "Comparing Types of Diabetic Retinopathy Screening",
-    "src": "JAMA Ophthalmology",
-    "d": "2026 Dec 30",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43257628/"
    }
   ],
   "vr": [
@@ -298,6 +286,18 @@
   ],
   "paeds": [
    {
+    "t": "Associations between plasma zinc levels and myopia in childhood: stratified analyses by cod liver oil supplementation",
+    "src": "British Journal of Ophthalmology",
+    "d": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263614/"
+   },
+   {
+    "t": "Incidence and Independent Correlates of Glaucoma-Related Adverse Events After Pediatric Cataract Surgery",
+    "src": "American Journal of Ophthalmology",
+    "d": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263401/"
+   },
+   {
     "t": "Retinoblastoma Occurs More Frequently in Boys than Girls: Evidence from Two Independent Worldwide Cohorts Including 9,913 Children",
     "src": "Ophthalmology",
     "d": "2026 Dec 29",
@@ -320,20 +320,8 @@
     "src": "British Journal of Ophthalmology",
     "d": "2026 Dec 21",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43223664/"
-   },
-   {
-    "t": "International consensuses on orthokeratology in myopia control in children by the academy of Asia-Pacific Professors of Ophthalmology (AAPPO) and the Asia-Pacific Myopia Society (APMS)",
-    "src": "Asia-Pacific Journal of Ophthalmology",
-    "d": "2026 Nov-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43211841/"
-   },
-   {
-    "t": "Pharmacokinetics and Safety of Gemcitabine Following Ophthalmic Artery Chemosurgery in the Swine Model: Toward Clinical Application in Retinoblastoma",
-    "src": "IOVS",
-    "d": "2026 Dec 8",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43210231/"
    }
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
  }
 }
